@@ -1,8 +1,9 @@
 <div align="center">
 
-<h1>Hi 👋 I'm Junsu</h1>
+<h1>Hi I'm Junsu</h1>
 <p>Web Developer · AI Enthusiast</p>
 
+<img src="https://img.shields.io/badge/javascript-31DAFB?logo=javascript&logoColor=red" />
 <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" />
 <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" />
