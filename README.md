@@ -4,7 +4,7 @@
 <div align="center">
 
 <h1>Hi I'm Junsu</h1>
-<p>Web Developer · AI Enthusiast</p>
+<p>나만한 사람 없다잉~</p>
 
 ## 🛠 Tech Stack
 
