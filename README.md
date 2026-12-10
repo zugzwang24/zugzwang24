@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="[https://drive.usercontent.google.com/download?id=1V-Rw_IIga3gJroRVf4kAAbxsPXLZ4YXz&amp;export=download](https://drive.google.com/file/d/1V-Rw_IIga3gJroRVf4kAAbxsPXLZ4YXz/view?usp=sharing)"
+  <img src="https://drive.usercontent.google.com/download?id=1V-Rw_IIga3gJroRVf4kAAbxsPXLZ4YXz&amp;export=download"
        width="620" alt="봇치 라이브하우스 배너">
 </div>
 <div align="center">
