@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="./bocchi-header.gif" width="560" alt="분홍빛 꽃 사이에 앉은 히토리">
+  <img src="https://drive.usercontent.google.com/download?id=1V-Rw_IIga3gJroRVf4kAAbxsPXLZ4YXz&amp;export=download"
+       width="620" alt="봇치 라이브하우스 배너">
 </div>
 <div align="center">
 
