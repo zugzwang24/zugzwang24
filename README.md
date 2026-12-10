@@ -34,7 +34,6 @@
 
 ### ☁️ Cloud
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
-<p>꾸준히 배우고, 직접 만들어봅니다.</p>
 
 </div>
 <!--
