@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="https://giffiles.alphacoders.com/221/221703.gif"
-       width="638" alt="기타 옆에 웅크려 앉은 고토 히토리">
+  <img src="./bocchi-header.gif" width="560" alt="분홍빛 꽃 사이에 앉은 히토리">
 </div>
 <div align="center">
 
