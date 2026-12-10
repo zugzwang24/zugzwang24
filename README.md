@@ -1,4 +1,6 @@
-<img src="https://media1.tenor.com/m/_vyAMg4vWZYAAAAC/takagi.gif" alt="타카기 양 움짤">
+<div align="center">
+  <img src="https://media1.tenor.com/m/_vyAMg4vWZYAAAAC/takagi.gif" alt="타카기 양" width="100%">
+</div>
 <div align="center">
 
 <h1>Hi I'm Junsu</h1>
