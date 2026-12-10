@@ -1,10 +1,13 @@
 <div align="center">
-  <img src="https://media1.tenor.com/m/_vyAMg4vWZYAAAAC/takagi.gif" alt="타카기 양" width="100%">
+  <img src="https://giffiles.alphacoders.com/221/221703.gif"
+       width="638" alt="기타 옆에 웅크려 앉은 고토 히토리">
 </div>
 <div align="center">
 
-<h1>Hi I'm Junsu</h1>
-<p>나만한 사람 없다잉~</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Doto&weight=700&size=32&duration=3500&pause=1200&color=D64B86&center=true&vCenter=true&repeat=true&width=700&height=60&lines=Hi%2C+I%27m+Junsu.;Web+Developer+%C2%B7+AI+Enthusiast"
+       alt="Hi, I'm Junsu. — Web Developer · AI Enthusiast">
+</p>
 
 ## 🛠 Tech Stack
 
