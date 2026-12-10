@@ -5,11 +5,19 @@
 
 <div align="center">
 
-<p align="center">
+<div align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Doto&weight=700&size=32&duration=3500&pause=1200&color=D64B86&center=true&vCenter=true&repeat=true&width=700&height=60&lines=Hi%2C+I%27m+Junsu.;Web+Developer+%C2%B7+AI+Enthusiast"
        alt="Hi, I'm Junsu. — Web Developer · AI Enthusiast">
-</p>
+</div>
 
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/stack/tech-stack-dark-mobile.svg">
+    <source media="(max-width: 600px)" srcset="./assets/stack/tech-stack-light-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/tech-stack-dark.svg">
+    <img src="./assets/stack/tech-stack-light.svg" width="620" alt="Junsu의 기술 스택">
+  </picture>
+</div>
 ## 🛠 Tech Stack
 
 ### Languages
