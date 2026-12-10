@@ -1,7 +1,8 @@
 <div align="center">
   <img src="https://drive.usercontent.google.com/download?id=1V-Rw_IIga3gJroRVf4kAAbxsPXLZ4YXz&amp;export=download"
-       width="620" alt="봇치 라이브하우스 배너">
+       width="620" alt="고죠 히토리 봇치~">
 </div>
+
 <div align="center">
 
 <p align="center">
