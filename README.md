@@ -1,3 +1,4 @@
+<div class="tenor-gif-embed" data-postid="19085008" data-share-method="host" data-aspect-ratio="2" data-width="100%"><a href="https://tenor.com/view/takagi-gif-19085008">Takagi GIF</a>from <a href="https://tenor.com/search/takagi-gifs">Takagi GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
 <div align="center">
 
 <h1>Hi I'm Junsu</h1>
