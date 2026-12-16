@@ -19,6 +19,15 @@
   </picture>
 </div>
 
+<!-- CONTRIBUTIONS:START -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/contributions-dark.svg">
+    <img src="./assets/contributions/contributions-light.svg" width="620" alt="Junsu의 핑크 contribution 잔디와 뱀 애니메이션">
+  </picture>
+</div>
+<!-- CONTRIBUTIONS:END -->
+
 </div>
 <!--
 **zugzwang24/zugzwang24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
