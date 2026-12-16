@@ -1,13 +1,13 @@
 <div align="left">
   <picture>
-    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/zugzwang24/zugzwang24/refs/heads/main/assets/terminal/neofetch-mobile.svg?v=25d374f">
-    <img src="https://raw.githubusercontent.com/zugzwang24/zugzwang24/refs/heads/main/assets/terminal/neofetch.svg?v=25d374f" width="100%"
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/zugzwang24/zugzwang24/main/assets/terminal/neofetch-mobile.svg?v=f65d7a85">
+    <img src="https://raw.githubusercontent.com/zugzwang24/zugzwang24/main/assets/terminal/neofetch.svg?v=f65d7a85" width="100%"
          alt="Junsu's terminal with Bocchi holding a guitar. OS: Arch Linux. Host: Korea University Sejong Campus. Degree: Computer Science and Software Engineering. Location: Secret ;) Editor: VS Code. Job: Guitarist. Languages: JavaScript, TypeScript, Python, C, C++. Stack: React, Next.js, Node.js, AWS. Tools: Figma, Docker, Discord, Notion, ERD Cloud. AI: ChatGPT, Gemini, Claude. 2025: LIKELION UNIV, 13th Cohort. 2026: President, UnderDog Revolution.">
   </picture>
   <br>
   <picture>
-    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/zugzwang24/zugzwang24/refs/heads/main/assets/terminal/player-mobile.svg?v=25d374f">
-    <img src="https://raw.githubusercontent.com/zugzwang24/zugzwang24/refs/heads/main/assets/terminal/player.svg?v=25d374f" width="100%"
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/zugzwang24/zugzwang24/main/assets/terminal/player-mobile.svg?v=f65d7a85">
+    <img src="https://raw.githubusercontent.com/zugzwang24/zugzwang24/main/assets/terminal/player.svg?v=f65d7a85" width="100%"
          alt="sudo playlist --favorite → cool kids always gotta be so late">
   </picture>
 </div>

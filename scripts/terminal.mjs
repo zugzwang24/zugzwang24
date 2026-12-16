@@ -30,19 +30,37 @@ const rule = (x,y,length) => `<path d="M${x} ${y}h${length}" stroke="#62354f" st
 const account = `<tspan fill="${pink}">${user}</tspan><tspan fill="#ffc3d9">@</tspan>${host}`;
 const prompt = account + `:<tspan fill="${blue}">~</tspan><tspan fill="${pink}">$</tspan>`;
 function frame(w,h,title,desc,contents) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="${fonts}" role="img" aria-labelledby="title desc">
+  // Reserve space in the SVG viewport for the light outside the window.
+  // Filter only the rim. Text and pixel art stay sharp.
+  const pad = w < 400 ? 6 : 10;
+  const width = w + 2 * pad, height = h + 2 * pad;
+  const bounds = `x="-${pad}" y="-${pad}" width="${width}" height="${height}"`;
+  const rim = `x=".75" y=".75" width="${w-1.5}" height="${h-1.5}" rx="10"`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="-${pad} -${pad} ${width} ${height}" font-family="${fonts}" role="img" aria-labelledby="title desc">
 <title id="title">${title}</title>
 <desc id="desc">${desc}</desc>
 <defs>
   <linearGradient id="bg" x2=".94" y2=".45"><stop stop-color="#231520"/><stop offset=".64" stop-color="#160f19"/><stop offset="1" stop-color="#1b111c"/></linearGradient>
-  <linearGradient id="edge" x2="1" y2=".75"><stop stop-color="#bf6088"/><stop offset=".6" stop-color="#64364f"/><stop offset="1" stop-color="#a65679"/></linearGradient>
-  <clipPath id="window"><rect x=".75" y=".75" width="${w-1.5}" height="${h-1.5}" rx="10"/></clipPath>
+  <linearGradient id="edge" x2=".92" y2=".65">
+    <stop stop-color="#ffe1f2"/><stop offset=".34" stop-color="#ff86bf"/>
+    <stop offset=".69" stop-color="#ffabd2"/><stop offset="1" stop-color="#ffd6ed"/>
+  </linearGradient>
+  <filter id="halo" filterUnits="userSpaceOnUse" ${bounds} color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="${pad * .44}"/>
+  </filter>
+  <filter id="bloom" filterUnits="userSpaceOnUse" ${bounds} color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="1.6"/>
+  </filter>
+  <rect id="rim" ${rim} fill="none"/>
+  <clipPath id="window"><rect ${rim}/></clipPath>
 </defs>
 <g clip-path="url(#window)">
 <rect width="${w}" height="${h}" fill="url(#bg)"/>
 ${contents}
 </g>
-<rect x=".75" y=".75" width="${w-1.5}" height="${h-1.5}" rx="10" stroke="url(#edge)" stroke-width="1.5" fill="none"/>
+<use href="#rim" stroke="#ff2583" stroke-width="5" opacity=".68" filter="url(#halo)"/>
+<use href="#rim" stroke="#ff419b" stroke-width="3" opacity=".96" filter="url(#bloom)"/>
+<use href="#rim" stroke="url(#edge)" stroke-width="1.35"/>
 </svg>\n`;
 }
 
@@ -69,30 +87,30 @@ function introduction(mobile) {
   const w = mobile ? 360 : desktopWidth;
   const body = [
     titleBar(w),
-    text(mobile?14:24,mobile?58:67,prompt+'  <tspan fill="#fff2f7">neofetch</tspan> <tspan fill="'+blue+'">--bocchi</tspan>',white,mobile?13:17,true)
+    text(mobile?14:24,mobile?58:67,prompt+'  <tspan fill="#fff2f7">neofetch</tspan> <tspan fill="'+blue+'">--bocchi</tspan>',white,mobile?12.5:15,true)
   ];
   if (mobile) {
     body.push(
       portrait(9,127,3.35),
-      text(132,92,account,white,15,true), rule(132,104,208),
+      text(132,92,account,white,14,true), rule(132,104,208),
       row(132,126,'OS',67),
       row(132,149,'Host',67,['Korea University','Sejong Campus']),
       row(132,190,'Degree',67,['Computer Science','and Software','Engineering']),
       row(132,249,'Location',79), row(132,272,'Editor',79), row(132,295,'Job',79),
       rule(15,315,330),
-      row(15,340,'Lang',60,['JavaScript, TypeScript,','Python, C, C++'],14),
-      row(15,383,'Stack',60,undefined,14),
-      row(15,408,'Tools',60,['Figma, Docker, Discord,','Notion, ERD Cloud'],14),
-      row(15,451,'AI',60,undefined,14),
+      row(15,340,'Lang',60,['JavaScript, TypeScript,','Python, C, C++']),
+      row(15,383,'Stack',60),
+      row(15,408,'Tools',60,['Figma, Docker, Discord,','Notion, ERD Cloud']),
+      row(15,451,'AI',60),
       rule(15,470,330),
-      row(15,496,'2025',60,undefined,14), row(15,521,'2026',60,undefined,14)
+      row(15,496,'2025',60), row(15,521,'2026',60)
     );
   } else {
     const left = 253;
-    const info = (y,key) => row(left,y,key,103,undefined,16);
+    const info = (y,key) => row(left,y,key,103,undefined,14);
     body.push(
       portrait(27,155,6),
-      text(left,105,account,white,19,true), rule(left,119,w-left-26),
+      text(left,105,account,white,17,true), rule(left,119,w-left-26),
       info(146,'OS'), info(171,'Host'), info(196,'Degree'),
       info(221,'Location'), info(246,'Editor'), info(271,'Job'),
       info(305,'Lang'), info(330,'Stack'), info(355,'Tools'), info(380,'AI'),
@@ -109,7 +127,7 @@ function introduction(mobile) {
 function playlist(mobile) {
   const w = mobile ? 360 : desktopWidth, x = mobile ? 14 : 24;
   const prefix = mobile ? '<tspan fill="'+pink+'">junsu</tspan>:<tspan fill="'+blue+'">~</tspan>$' : prompt;
-  const size = mobile ? 14 : 17;
+  const size = mobile ? 13 : 15;
   const step = size * 0.605;
   const start = x + Math.round((mobile ? 9 : 20) * step);
   const length = Math.round(command.length * step);

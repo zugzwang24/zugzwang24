@@ -1,9 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="112" viewBox="0 0 800 112" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, monospace" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="132" viewBox="-10 -10 820 132" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, monospace" role="img" aria-labelledby="title desc">
 <title id="title">sudo playlist --favorite</title>
 <desc id="desc">cool kids always gotta be so late</desc>
 <defs>
   <linearGradient id="bg" x2=".94" y2=".45"><stop stop-color="#231520"/><stop offset=".64" stop-color="#160f19"/><stop offset="1" stop-color="#1b111c"/></linearGradient>
-  <linearGradient id="edge" x2="1" y2=".75"><stop stop-color="#bf6088"/><stop offset=".6" stop-color="#64364f"/><stop offset="1" stop-color="#a65679"/></linearGradient>
+  <linearGradient id="edge" x2=".92" y2=".65">
+    <stop stop-color="#ffe1f2"/><stop offset=".34" stop-color="#ff86bf"/>
+    <stop offset=".69" stop-color="#ffabd2"/><stop offset="1" stop-color="#ffd6ed"/>
+  </linearGradient>
+  <filter id="halo" filterUnits="userSpaceOnUse" x="-10" y="-10" width="820" height="132" color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="4.4"/>
+  </filter>
+  <filter id="bloom" filterUnits="userSpaceOnUse" x="-10" y="-10" width="820" height="132" color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="1.6"/>
+  </filter>
+  <rect id="rim" x=".75" y=".75" width="798.5" height="110.5" rx="10" fill="none"/>
   <clipPath id="window"><rect x=".75" y=".75" width="798.5" height="110.5" rx="10"/></clipPath>
 </defs>
 <g clip-path="url(#window)">
@@ -17,26 +27,28 @@
       #ready { animation: ready 12s linear infinite }
       #bars rect { transform-box:fill-box;transform-origin:center;animation:beat .65s ease-in-out alternate infinite }
     }
-    @keyframes type { 0%,4% {width:0} 21%,100% {width:247px} }
-    @keyframes move { 0%,4% {transform:translateX(0)} 21%,100% {transform:translateX(247px)} 0%,23%{opacity:1}23.1%,100%{opacity:0} }
+    @keyframes type { 0%,4% {width:0} 21%,100% {width:218px} }
+    @keyframes move { 0%,4% {transform:translateX(0)} 21%,100% {transform:translateX(218px)} 0%,23%{opacity:1}23.1%,100%{opacity:0} }
     @keyframes reply { 0%,23% {opacity:0} 25%,98%{opacity:1} 100%{opacity:0} }
     @keyframes ready { 0%,27%{opacity:0} 28%,98%{opacity:1} 100%{opacity:0} }
     @keyframes blink { 50%{opacity:0} }
     @keyframes beat { from {transform:scaleY(.32)} to {transform:scaleY(1)} }
   </style>
-  <clipPath id="typing"><rect id="reveal" x="230" y="6" width="247" height="32"/></clipPath>
-  <text x="24" y="30" fill="#ffedf4" font-size="17" font-weight="700"><tspan fill="#ff86b1">junsu</tspan><tspan fill="#ffc3d9">@</tspan>zugzwang24:<tspan fill="#95d8ff">~</tspan><tspan fill="#ff86b1">$</tspan></text>
-  <text x="230" y="30" fill="#ffedf4" font-size="17" textLength="247" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">sudo playlist --favorite</text>
-  <rect id="input" x="231" y="15" width="10" height="18" opacity="0" fill="#ff86b1"/>
+  <clipPath id="typing"><rect id="reveal" x="206" y="6" width="218" height="32"/></clipPath>
+  <text x="24" y="30" fill="#ffedf4" font-size="15" font-weight="700"><tspan fill="#ff86b1">junsu</tspan><tspan fill="#ffc3d9">@</tspan>zugzwang24:<tspan fill="#95d8ff">~</tspan><tspan fill="#ff86b1">$</tspan></text>
+  <text x="206" y="30" fill="#ffedf4" font-size="15" textLength="218" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">sudo playlist --favorite</text>
+  <rect id="input" x="207" y="17" width="9" height="16" opacity="0" fill="#ff86b1"/>
   <g id="output">
     <path d="M26 50v12l10-6Z" fill="#ffcf85"/>
-    <text x="46" y="61" fill="#ffabc9" font-size="17" font-weight="700">cool kids always gotta be so late</text>
+    <text x="46" y="61" fill="#ffabc9" font-size="15" font-weight="700">cool kids always gotta be so late</text>
     <g id="bars"><rect x="695" y="51" width="3" height="6" rx="1.5" fill="#ffb4cf" style="animation-delay:-0s"/><rect x="700.5" y="48" width="3" height="12" rx="1.5" fill="#ff86b1" style="animation-delay:-0.37s"/><rect x="706" y="44" width="3" height="20" rx="1.5" fill="#ff86b1" style="animation-delay:-0.03s"/><rect x="711.5" y="47.5" width="3" height="13" rx="1.5" fill="#ffb4cf" style="animation-delay:-0.4s"/><rect x="717" y="42" width="3" height="24" rx="1.5" fill="#ff86b1" style="animation-delay:-0.06s"/><rect x="722.5" y="44.5" width="3" height="19" rx="1.5" fill="#ff86b1" style="animation-delay:-0.43s"/><rect x="728" y="48.5" width="3" height="11" rx="1.5" fill="#ffb4cf" style="animation-delay:-0.09s"/><rect x="733.5" y="46" width="3" height="16" rx="1.5" fill="#ff86b1" style="animation-delay:-0.46s"/><rect x="739" y="39.5" width="3" height="29" rx="1.5" fill="#ff86b1" style="animation-delay:-0.12s"/><rect x="744.5" y="42.5" width="3" height="23" rx="1.5" fill="#ffb4cf" style="animation-delay:-0.49s"/><rect x="750" y="47.5" width="3" height="13" rx="1.5" fill="#ff86b1" style="animation-delay:-0.15s"/><rect x="755.5" y="49.5" width="3" height="9" rx="1.5" fill="#ff86b1" style="animation-delay:-0.52s"/><rect x="761" y="45.5" width="3" height="17" rx="1.5" fill="#ffb4cf" style="animation-delay:-0.18s"/><rect x="766.5" y="49" width="3" height="10" rx="1.5" fill="#ff86b1" style="animation-delay:-0.55s"/><rect x="772" y="51.5" width="3" height="5" rx="1.5" fill="#ff86b1" style="animation-delay:-0.21s"/></g>
   </g>
   <g id="ready">
-    <text x="24" y="92" fill="#ffedf4" font-size="17" font-weight="700"><tspan fill="#ff86b1">junsu</tspan><tspan fill="#ffc3d9">@</tspan>zugzwang24:<tspan fill="#95d8ff">~</tspan><tspan fill="#ff86b1">$</tspan></text>
-    <rect id="cursor" x="230" y="77" width="10" height="18" fill="#ff86b1"/>
+    <text x="24" y="92" fill="#ffedf4" font-size="15" font-weight="700"><tspan fill="#ff86b1">junsu</tspan><tspan fill="#ffc3d9">@</tspan>zugzwang24:<tspan fill="#95d8ff">~</tspan><tspan fill="#ff86b1">$</tspan></text>
+    <rect id="cursor" x="206" y="79" width="9" height="16" fill="#ff86b1"/>
   </g>
 </g>
-<rect x=".75" y=".75" width="798.5" height="110.5" rx="10" stroke="url(#edge)" stroke-width="1.5" fill="none"/>
+<use href="#rim" stroke="#ff2583" stroke-width="5" opacity=".68" filter="url(#halo)"/>
+<use href="#rim" stroke="#ff419b" stroke-width="3" opacity=".96" filter="url(#bloom)"/>
+<use href="#rim" stroke="url(#edge)" stroke-width="1.35"/>
 </svg>
