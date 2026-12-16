@@ -10,22 +10,16 @@
        alt="Hi, I'm Junsu. — Web Developer · AI Enthusiast">
 </div>
 
-<!-- GitHub chooses the theme. Each picture only selects the layout by width. -->
 <div align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./junsu-pink-tech-stack/assets/stack/tech-stack-dark-mobile.svg">
-    <img src="./junsu-pink-tech-stack/assets/stack/tech-stack-dark.svg#gh-dark-mode-only" width="620" alt="Junsu의 기술 스택">
-  </picture>
-  <picture>
-    <source media="(max-width: 600px)" srcset="./junsu-pink-tech-stack/assets/stack/tech-stack-light-mobile.svg">
-    <img src="./junsu-pink-tech-stack/assets/stack/tech-stack-light.svg#gh-light-mode-only" width="620" alt="Junsu의 기술 스택">
+    <source media="(max-width: 600px)" srcset="./junsu-pink-tech-stack/assets/stack/tech-stack-mobile.svg">
+    <img src="./junsu-pink-tech-stack/assets/stack/tech-stack.svg" width="620" alt="Junsu의 기술 스택">
   </picture>
 </div>
 
 <!-- CONTRIBUTIONS:START -->
 <div align="center">
-  <img src="./assets/contributions/contributions-dark.svg#gh-dark-mode-only" width="620" alt="Junsu의 핑크 contribution 잔디와 뱀 애니메이션">
-  <img src="./assets/contributions/contributions-light.svg#gh-light-mode-only" width="620" alt="Junsu의 핑크 contribution 잔디와 뱀 애니메이션">
+  <img src="./assets/contributions/contributions.svg" width="620" alt="Junsu의 핑크 contribution 잔디와 뱀 애니메이션">
 </div>
 <!-- CONTRIBUTIONS:END -->
 
