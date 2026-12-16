@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="372" height="652" viewBox="-6 -6 372 652" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, monospace" role="img" aria-labelledby="title desc">
+<title id="title">Junsu | neofetch --bocchi</title>
+<desc id="desc">Bocchi holding a guitar. OS: Arch Linux Host: Korea University Sejong Campus Degree: Computer Science and Software Engineering Location: Secret ;) Editor: VS Code Job: Guitarist Lang: JavaScript, TypeScript, Python, C, C++ Stack: React, Next.js, Node.js, AWS Tools: Figma, Docker, Discord, Notion, ERD Cloud AI: ChatGPT, Gemini, Claude 2025: LIKELION UNIV, 13th Cohort 2026: President, UnderDog Revolution sudo playlist --favorite cool kids always gotta be so late</desc>
+<defs>
+  <linearGradient id="bg" x2=".94" y2=".45"><stop stop-color="#231520"/><stop offset=".64" stop-color="#160f19"/><stop offset="1" stop-color="#1b111c"/></linearGradient>
+  <linearGradient id="edge" x2=".92" y2=".65">
+    <stop stop-color="#ffe1f2"/><stop offset=".34" stop-color="#ff86bf"/>
+    <stop offset=".69" stop-color="#ffabd2"/><stop offset="1" stop-color="#ffd6ed"/>
+  </linearGradient>
+  <filter id="halo" filterUnits="userSpaceOnUse" x="-6" y="-6" width="372" height="652" color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="2.64"/>
+  </filter>
+  <filter id="bloom" filterUnits="userSpaceOnUse" x="-6" y="-6" width="372" height="652" color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="1.6"/>
+  </filter>
+  <rect id="rim" x=".75" y=".75" width="358.5" height="638.5" rx="10" fill="none"/>
+  <clipPath id="window"><rect x=".75" y=".75" width="358.5" height="638.5" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#window)">
+<rect width="360" height="640" fill="url(#bg)"/>
+<path fill="#321d2c" d="M0 0H360V32H0Z"/>
+<path d="M0 32.5H360" stroke="#703852"/>
+<path d="M15 12l5 5-5 5m7 0h6" stroke="#ff86b1" stroke-width="2" fill="none"/>
+<text x="36" y="21" fill="#ffc2d9" font-size="12" font-weight="700">zsh</text>
+<path d="M69 9v15" stroke="#89506b"/>
+<text x="82" y="21" fill="#eec0d3" font-size="12" font-weight="700">junsu@zugzwang24: ~</text>
+<g transform="translate(293 11)">
+<path d="M0 10h10m12-9h9v9h-9Z" fill="none" stroke="#d9a1bd" stroke-width="1.4"/>
+<rect x="41" y="-4" width="19" height="19" rx="4" fill="#a73d69"/>
+<path d="M47 2l7 7m0-7-7 7" stroke="#fff1fa" stroke-width="1.5"/>
+</g>
+<style>
+    @media (prefers-reduced-motion: no-preference) {
+      #fetch-width { animation: fetch-type 1100ms steps(17,end) 250ms both }
+      #fetch-caret { animation: fetch-move 1100ms steps(17,end) 250ms both }
+      #fetch-input { animation: fetch-active 1520ms linear }
+      .profile-line { animation: print-line 265ms ease-out both }
+    }
+    @keyframes fetch-type { from {width:0} to {width:129px} }
+    @keyframes fetch-move { from {transform:translateX(0)} to {transform:translateX(129px)} }
+    @keyframes fetch-active { from,to {opacity:1} }
+    @keyframes print-line { from {transform:translateX(-7px);opacity:0} to {transform:translateX(0);opacity:1} }
+  </style>
+  <clipPath id="fetch-clip"><rect id="fetch-width" x="165" y="38" width="129" height="26"/></clipPath>
+  <text x="14" y="58" fill="#ffedf4" font-size="12.5" font-weight="700"><tspan fill="#ff86b1">junsu</tspan><tspan fill="#ffc3d9">@</tspan>zugzwang24:<tspan fill="#95d8ff">~</tspan><tspan fill="#ff86b1">$</tspan></text>
+  <text x="165" y="58" fill="#fff2f7" font-size="12.5" font-weight="700" textLength="129" lengthAdjust="spacingAndGlyphs" clip-path="url(#fetch-clip)">neofetch <tspan fill="#95d8ff">--bocchi</tspan></text>
+  <g id="fetch-input" opacity="0">
+    <rect id="fetch-caret" x="166" y="47.5" width="8" height="13.5" fill="#ff86b1"/>
+  </g>
+<g transform="translate(9 127) scale(3.35)" shape-rendering="crispEdges">
+<path fill="#cca9b7" d="M9 0h6v1H9ZM7 1h10v1H7ZM6 2h12v1H6ZM7 3h12v1H7ZM10 4h10v1H10ZM10 5h10v1H10ZM4 6h3v1H4ZM10 6h10v1H10ZM4 7h5v1H4ZM10 7h3v1H10ZM15 7h5v1H15ZM4 8h3v1H4ZM11 8h1v1H11ZM17 8h3v1H17ZM4 9h2v1H4ZM18 9h2v1H18ZM4 10h2v1H4ZM18 10h2v1H18ZM28 10h5v1H28ZM4 11h2v1H4ZM18 11h2v1H18ZM27 11h5v1H27ZM4 12h2v1H4ZM18 12h2v1H18ZM26 12h5v1H26ZM3 13h3v1H3ZM18 13h3v1H18ZM27 13h3v1H27ZM3 14h4v1H3ZM17 14h4v1H17ZM28 14h1v1H28ZM3 15h3v1H3ZM8 15h8v1H8ZM18 15h3v1H18ZM3 16h2v1H3ZM19 16h2v1H19ZM3 17h2v1H3ZM19 17h2v1H19ZM3 18h1v1H3ZM5 18h2v1H5ZM3 19h1v1H3ZM5 19h3v1H5ZM3 20h1v1H3ZM5 20h3v1H5ZM21 20h3v1H21ZM5 21h8v1H5ZM20 21h4v1H20ZM4 22h5v1H4ZM13 22h1v1H13ZM19 22h4v1H19ZM3 23h1v1H3ZM6 23h2v1H6ZM19 23h2v1H19ZM2 24h1v1H2ZM1 25h1v1H1ZM0 26h1v1H0ZM14 26h1v1H14ZM0 27h1v1H0ZM13 27h1v1H13ZM0 28h1v1H0ZM12 28h1v1H12ZM14 28h4v1H14ZM0 29h1v1H0ZM11 29h1v1H11ZM1 30h1v1H1ZM11 30h1v1H11ZM2 31h2v1H2ZM9 31h2v1H9ZM4 32h5v1H4ZM6 34h6v1H6ZM13 34h6v1H13ZM6 35h6v1H6ZM13 35h6v1H13Z"/>
+<path fill="#e8dfe2" d="M4 3h3v1H4ZM4 4h3v1H4ZM4 5h3v1H4ZM9 7h1v1H9ZM13 7h2v1H13ZM7 8h4v1H7ZM12 8h5v1H12ZM6 9h2v1H6ZM10 9h4v1H10ZM16 9h2v1H16ZM6 10h2v1H6ZM10 10h4v1H10ZM16 10h2v1H16ZM6 11h2v1H6ZM10 11h4v1H10ZM16 11h2v1H16ZM8 12h8v1H8ZM6 13h5v1H6ZM13 13h5v1H13ZM7 14h10v1H7ZM26 14h1v1H26ZM25 15h1v1H25ZM23 16h2v1H23ZM21 17h2v1H21ZM20 18h4v1H20ZM19 19h1v1H19ZM21 19h3v1H21ZM17 20h2v1H17ZM16 21h1v1H16ZM14 22h2v1H14ZM8 23h2v1H8ZM13 23h1v1H13ZM7 24h3v1H7ZM11 24h2v1H11ZM7 25h2v1H7ZM10 25h1v1H10ZM6 27h1v1H6ZM7 28h1v1H7ZM8 29h1v1H8Z"/>
+<path fill="#7b626f" d="M7 4h3v1H7ZM7 5h3v1H7ZM7 6h3v1H7ZM29 9h1v1H29ZM32 9h1v1H32ZM32 11h1v1H32ZM30 13h1v1H30ZM27 14h1v1H27ZM26 15h3v1H26ZM25 16h3v1H25ZM23 17h3v1H23ZM24 18h1v1H24ZM20 19h1v1H20ZM19 20h2v1H19ZM17 21h3v1H17ZM16 22h3v1H16ZM14 23h3v1H14ZM13 24h3v1H13ZM11 25h3v1H11ZM9 26h4v1H9Z"/>
+<path fill="#251f27" d="M8 9h2v1H8ZM14 9h2v1H14ZM8 10h2v1H8ZM14 10h2v1H14ZM8 11h2v1H8ZM14 11h2v1H14ZM11 13h2v1H11Z"/>
+<path fill="#957582" d="M6 12h2v1H6ZM16 12h2v1H16ZM7 16h4v1H7ZM13 16h4v1H13ZM6 17h5v1H6ZM13 17h5v1H13ZM7 18h12v1H7ZM8 19h4v1H8ZM13 19h6v1H13ZM9 20h8v1H9ZM13 21h3v1H13ZM17 23h2v1H17ZM16 24h4v1H16ZM15 25h4v1H15ZM15 26h4v1H15ZM7 27h1v1H7ZM15 27h3v1H15ZM8 28h1v1H8ZM13 29h5v1H13ZM13 30h5v1H13ZM13 31h5v1H13ZM10 32h2v1H10ZM13 32h5v1H13ZM8 33h4v1H8ZM13 33h5v1H13Z"/>
+</g>
+<g class="profile-line" style="animation-delay:1520ms"><text x="132" y="92" fill="#ffedf4" font-size="14" font-weight="700"><tspan fill="#ff86b1">junsu</tspan><tspan fill="#ffc3d9">@</tspan>zugzwang24</text><path d="M132 104h208" stroke="#62354f" stroke-dasharray="5 3"/></g>
+<g class="profile-line" style="animation-delay:1635ms"><text x="132" y="126" fill="#ff86b1" font-size="13" font-weight="700">OS:</text><text x="199" y="126" fill="#ffedf4" font-size="13">Arch Linux</text></g>
+<g class="profile-line" style="animation-delay:1750ms"><text x="132" y="149" fill="#ff86b1" font-size="13" font-weight="700">Host:</text><text x="199" y="149" fill="#ffedf4" font-size="13">Korea University</text><text x="199" y="167" fill="#ffedf4" font-size="13">Sejong Campus</text></g>
+<g class="profile-line" style="animation-delay:1865ms"><text x="132" y="190" fill="#ff86b1" font-size="13" font-weight="700">Degree:</text><text x="199" y="190" fill="#ffedf4" font-size="13">Computer Science</text><text x="199" y="208" fill="#ffedf4" font-size="13">and Software</text><text x="199" y="226" fill="#ffedf4" font-size="13">Engineering</text></g>
+<g class="profile-line" style="animation-delay:1980ms"><text x="132" y="249" fill="#ff86b1" font-size="13" font-weight="700">Location:</text><text x="211" y="249" fill="#ffedf4" font-size="13">Secret ;)</text></g>
+<g class="profile-line" style="animation-delay:2095ms"><text x="132" y="272" fill="#ff86b1" font-size="13" font-weight="700">Editor:</text><text x="211" y="272" fill="#ffedf4" font-size="13">VS Code</text></g>
+<g class="profile-line" style="animation-delay:2210ms"><text x="132" y="295" fill="#ff86b1" font-size="13" font-weight="700">Job:</text><text x="211" y="295" fill="#ffcf85" font-size="13" font-weight="700">Guitarist</text></g>
+<g class="profile-line" style="animation-delay:2325ms"><path d="M15 315h330" stroke="#62354f" stroke-dasharray="5 3"/><text x="15" y="340" fill="#ff86b1" font-size="13" font-weight="700">Lang:</text><text x="75" y="340" fill="#ffedf4" font-size="13">JavaScript, TypeScript,</text><text x="75" y="358" fill="#ffedf4" font-size="13">Python, C, C++</text></g>
+<g class="profile-line" style="animation-delay:2440ms"><text x="15" y="383" fill="#ff86b1" font-size="13" font-weight="700">Stack:</text><text x="75" y="383" fill="#ffedf4" font-size="13">React, Next.js, Node.js, AWS</text></g>
+<g class="profile-line" style="animation-delay:2555ms"><text x="15" y="408" fill="#ff86b1" font-size="13" font-weight="700">Tools:</text><text x="75" y="408" fill="#ffedf4" font-size="13">Figma, Docker, Discord,</text><text x="75" y="426" fill="#ffedf4" font-size="13">Notion, ERD Cloud</text></g>
+<g class="profile-line" style="animation-delay:2670ms"><text x="15" y="451" fill="#ff86b1" font-size="13" font-weight="700">AI:</text><text x="75" y="451" fill="#ffedf4" font-size="13">ChatGPT, Gemini, Claude</text></g>
+<g class="profile-line" style="animation-delay:2785ms"><path d="M15 470h330" stroke="#62354f" stroke-dasharray="5 3"/><text x="15" y="496" fill="#95d8ff" font-size="13" font-weight="700">2025:</text><text x="75" y="496" fill="#ffedf4" font-size="13">LIKELION UNIV, 13th Cohort</text></g>
+<g class="profile-line" style="animation-delay:2900ms"><text x="15" y="521" fill="#95d8ff" font-size="13" font-weight="700">2026:</text><text x="75" y="521" fill="#ffedf4" font-size="13">President, UnderDog Revolution</text></g>
+<path id="divider" d="M14 546.5H346" stroke="#744359" stroke-width="1"/>
+<g id="playlist" transform="translate(0 546)"><style>
+    @media (prefers-reduced-motion: no-preference) {
+      #playlist { animation: show-player 120ms linear 3315ms both }
+      #reveal { animation: type 12s steps(24,end) infinite }
+      #input { animation: move 12s steps(24,end) infinite }
+      #cursor { animation: blink 1s step-end infinite }
+      #output { animation: reply 12s linear infinite }
+      #ready { animation: ready 12s linear infinite }
+      #reveal, #input, #output, #ready { animation-delay:3315ms; animation-fill-mode:backwards }
+      #bars rect { transform-box:fill-box;transform-origin:center;animation:beat .65s ease-in-out alternate infinite }
+    }
+    @keyframes show-player { from {opacity:0} to {opacity:1} }
+    @keyframes type { 0%,4% {width:0} 21%,100% {width:189px} }
+    @keyframes move { 0%,4% {transform:translateX(0)} 21%,100% {transform:translateX(189px)} 0%,23%{opacity:1}23.1%,100%{opacity:0} }
+    @keyframes reply { 0%,23% {opacity:0} 25%,98%{opacity:1} 100%{opacity:0} }
+    @keyframes ready { 0%,27%{opacity:0} 28%,98%{opacity:1} 100%{opacity:0} }
+    @keyframes blink { 50%{opacity:0} }
+    @keyframes beat { from {transform:scaleY(.32)} to {transform:scaleY(1)} }
+  </style>
+  <clipPath id="typing"><rect id="reveal" x="85" y="6" width="189" height="32"/></clipPath>
+  <text x="14" y="25" fill="#ffedf4" font-size="13" font-weight="700"><tspan fill="#ff86b1">junsu</tspan>:<tspan fill="#95d8ff">~</tspan>$</text>
+  <text x="85" y="25" fill="#ffedf4" font-size="13" textLength="189" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">sudo playlist --favorite</text>
+  <rect id="input" x="86" y="14" width="8" height="14" opacity="0" fill="#ff86b1"/>
+  <g id="output">
+    <path d="M16 40v12l10-6Z" fill="#ffcf85"/>
+    <text x="36" y="51" fill="#ffabc9" font-size="13" font-weight="700">cool kids always gotta be so late</text>
+  </g>
+  <g id="ready">
+    <text x="14" y="77" fill="#ffedf4" font-size="13" font-weight="700"><tspan fill="#ff86b1">junsu</tspan>:<tspan fill="#95d8ff">~</tspan>$</text>
+    <rect id="cursor" x="85" y="66" width="8" height="14" fill="#ff86b1"/>
+  </g></g>
+</g>
+<use href="#rim" stroke="#ff2583" stroke-width="5" opacity=".68" filter="url(#halo)"/>
+<use href="#rim" stroke="#ff419b" stroke-width="3" opacity=".96" filter="url(#bloom)"/>
+<use href="#rim" stroke="url(#edge)" stroke-width="1.35"/>
+</svg>

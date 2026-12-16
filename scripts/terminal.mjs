@@ -83,48 +83,91 @@ function row(x,y,key,gap,lines=[profile[key]],size=13) {
     text(x+gap,y+18*i,value,key==='Job'?gold:white,size,key==='Job')).join('');
 }
 const desktopWidth = 800;
-function introduction(mobile) {
-  const w = mobile ? 360 : desktopWidth;
-  const body = [
-    titleBar(w),
-    text(mobile?14:24,mobile?58:67,prompt+'  <tspan fill="#fff2f7">neofetch</tspan> <tspan fill="'+blue+'">--bocchi</tspan>',white,mobile?12.5:15,true)
-  ];
+const fetchCommand = 'neofetch --bocchi';
+const typingStart = 250;
+const typingDuration = 1100;
+const firstRow = typingStart + typingDuration + 170;
+const rowInterval = 115;
+const rowDuration = 265;
+
+// Each item is one terminal line, even when its value wraps on a phone.
+function profileRows(mobile) {
   if (mobile) {
-    body.push(
-      portrait(9,127,3.35),
-      text(132,92,account,white,14,true), rule(132,104,208),
+    return [
+      text(132,92,account,white,14,true) + rule(132,104,208),
       row(132,126,'OS',67),
       row(132,149,'Host',67,['Korea University','Sejong Campus']),
       row(132,190,'Degree',67,['Computer Science','and Software','Engineering']),
       row(132,249,'Location',79), row(132,272,'Editor',79), row(132,295,'Job',79),
-      rule(15,315,330),
-      row(15,340,'Lang',60,['JavaScript, TypeScript,','Python, C, C++']),
+      rule(15,315,330) + row(15,340,'Lang',60,['JavaScript, TypeScript,','Python, C, C++']),
       row(15,383,'Stack',60),
       row(15,408,'Tools',60,['Figma, Docker, Discord,','Notion, ERD Cloud']),
       row(15,451,'AI',60),
-      rule(15,470,330),
-      row(15,496,'2025',60), row(15,521,'2026',60)
-    );
-  } else {
-    const left = 253;
-    const info = (y,key) => row(left,y,key,103,undefined,14);
-    body.push(
-      portrait(27,155,6),
-      text(left,105,account,white,17,true), rule(left,119,w-left-26),
-      info(146,'OS'), info(171,'Host'), info(196,'Degree'),
-      info(221,'Location'), info(246,'Editor'), info(271,'Job'),
-      info(305,'Lang'), info(330,'Stack'), info(355,'Tools'), info(380,'AI'),
-      rule(left,399,w-left-26),
-      info(426,'2025'), info(451,'2026')
-    );
+      rule(15,470,330) + row(15,496,'2025',60), row(15,521,'2026',60)
+    ];
   }
-  return frame(w,mobile?546:478,'Junsu | neofetch --bocchi',
-    ['Bocchi holding a guitar.', ...['OS','Host','Degree','Location','Editor','Job','Lang','Stack','Tools','AI','2025','2026']
-      .map(key=>key+': '+profile[key])].join(' '),body.join('\n'));
+  const left = 253;
+  const info = (y,key) => row(left,y,key,103,undefined,14);
+  return [
+    text(left,105,account,white,17,true) + rule(left,119,desktopWidth-left-26),
+    info(146,'OS'), info(171,'Host'), info(196,'Degree'),
+    info(221,'Location'), info(246,'Editor'), info(271,'Job'),
+    info(305,'Lang'), info(330,'Stack'), info(355,'Tools'), info(380,'AI'),
+    rule(left,399,desktopWidth-left-26) + info(426,'2025'), info(451,'2026')
+  ];
 }
 
-// A separate command-only panel. All text is visible without CSS animation.
-function playlist(mobile) {
+function startPrompt(mobile) {
+  const size = mobile ? 12.5 : 15;
+  const x = mobile ? 14 : 24, y = mobile ? 58 : 67;
+  const step = size * .605;
+  const start = x + Math.round(20 * step);
+  const length = Math.round(fetchCommand.length * step);
+  const [program, flag] = fetchCommand.split(' ');
+  const typing = `${typingDuration}ms steps(${fetchCommand.length},end) ${typingStart}ms both`;
+  return `<style>
+    @media (prefers-reduced-motion: no-preference) {
+      #fetch-width { animation: fetch-type ${typing} }
+      #fetch-caret { animation: fetch-move ${typing} }
+      #fetch-input { animation: fetch-active ${firstRow}ms linear }
+      .profile-line { animation: print-line ${rowDuration}ms ease-out both }
+    }
+    @keyframes fetch-type { from {width:0} to {width:${length}px} }
+    @keyframes fetch-move { from {transform:translateX(0)} to {transform:translateX(${length}px)} }
+    @keyframes fetch-active { from,to {opacity:1} }
+    @keyframes print-line { from {transform:translateX(-7px);opacity:0} to {transform:translateX(0);opacity:1} }
+  </style>
+  <clipPath id="fetch-clip"><rect id="fetch-width" x="${start}" y="${y-20}" width="${length}" height="26"/></clipPath>
+  ${text(x,y,prompt,white,size,true)}
+  <text x="${start}" y="${y}" fill="#fff2f7" font-size="${size}" font-weight="700" textLength="${length}" lengthAdjust="spacingAndGlyphs" clip-path="url(#fetch-clip)">${program} <tspan fill="${blue}">${flag}</tspan></text>
+  <g id="fetch-input" opacity="0">
+    <rect id="fetch-caret" x="${start+1}" y="${y-size+2}" width="${Math.round(step)}" height="${size+1}" fill="${pink}"/>
+  </g>`;
+}
+
+function terminal(mobile) {
+  const w = mobile ? 360 : desktopWidth;
+  const split = mobile ? 546 : 478;
+  const inset = mobile ? 14 : 24;
+  const rows = profileRows(mobile);
+  const playerStart = firstRow + (rows.length-1)*rowInterval + rowDuration + 150;
+  const body = [
+    titleBar(w),
+    startPrompt(mobile),
+    // Keep the original pixel art outside all animated groups.
+    mobile ? portrait(9,127,3.35) : portrait(27,155,6),
+    ...rows.map((markup, i) =>
+      `<g class="profile-line" style="animation-delay:${firstRow+i*rowInterval}ms">${markup}</g>`
+    ),
+    `<path id="divider" d="M${inset} ${split+.5}H${w-inset}" stroke="#744359" stroke-width="1"/>`,
+    `<g id="playlist" transform="translate(0 ${split})">${playlist(mobile,playerStart)}</g>`
+  ];
+  const labels = ['OS','Host','Degree','Location','Editor','Job','Lang','Stack','Tools','AI','2025','2026'];
+  const desc = ['Bocchi holding a guitar.', ...labels.map(key=>key+': '+profile[key]), command, answer];
+  return frame(w,split+(mobile?94:112),'Junsu | '+fetchCommand,desc.join(' '),body.join('\n'));
+}
+
+function playlist(mobile,delay) {
   const w = mobile ? 360 : desktopWidth, x = mobile ? 14 : 24;
   const prefix = mobile ? '<tspan fill="'+pink+'">junsu</tspan>:<tspan fill="'+blue+'">~</tspan>$' : prompt;
   const size = mobile ? 13 : 15;
@@ -136,15 +179,18 @@ function playlist(mobile) {
   const equalizer = [6,12,20,13,24,19,11,16,29,23,13,9,17,10,5].map((height,i) =>
     `<rect x="${w-105+i*5.5}" y="${54-height/2}" width="3" height="${height}" rx="1.5" fill="${i%3===0?'#ffb4cf':pink}" style="animation-delay:-${(i*37)%71/100}s"/>`
   ).join('');
-  const contents = `<style>
+  return `<style>
     @media (prefers-reduced-motion: no-preference) {
+      #playlist { animation: show-player 120ms linear ${delay}ms both }
       #reveal { animation: type 12s steps(${command.length},end) infinite }
       #input { animation: move 12s steps(${command.length},end) infinite }
       #cursor { animation: blink 1s step-end infinite }
       #output { animation: reply 12s linear infinite }
       #ready { animation: ready 12s linear infinite }
+      #reveal, #input, #output, #ready { animation-delay:${delay}ms; animation-fill-mode:backwards }
       #bars rect { transform-box:fill-box;transform-origin:center;animation:beat .65s ease-in-out alternate infinite }
     }
+    @keyframes show-player { from {opacity:0} to {opacity:1} }
     @keyframes type { 0%,4% {width:0} 21%,100% {width:${length}px} }
     @keyframes move { 0%,4% {transform:translateX(0)} 21%,100% {transform:translateX(${length}px)} 0%,23%{opacity:1}23.1%,100%{opacity:0} }
     @keyframes reply { 0%,23% {opacity:0} 25%,98%{opacity:1} 100%{opacity:0} }
@@ -164,11 +210,8 @@ function playlist(mobile) {
     ${text(x,baseline+2*spacing,prefix,white,size,true)}
     <rect id="cursor" x="${start}" y="${baseline+2*spacing-size+2}" width="${Math.round(step)}" height="${size+1}" fill="${pink}"/>
   </g>`;
-  return frame(w,mobile?94:112,command,answer,contents);
 }
 for (const mobile of [false,true]) {
-  const suffix = mobile ? '-mobile.svg' : '.svg';
-  for (const [name,draw] of [['neofetch',introduction],['player',playlist]]) {
-    await writeFile(new URL(name + suffix, dir),draw(mobile));
-  }
+  const name = mobile ? 'terminal-mobile.svg' : 'terminal.svg';
+  await writeFile(new URL(name,dir),terminal(mobile));
 }
