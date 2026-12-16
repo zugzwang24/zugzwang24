@@ -2,21 +2,24 @@
 <title id="title">Junsu | neofetch --bocchi</title>
 <desc id="desc">Bocchi holding a guitar. OS: Arch Linux Host: Korea University Sejong Campus Degree: Computer Science and Software Engineering Location: Secret ;) Editor: VS Code Job: Guitarist Lang: JavaScript, TypeScript, Python, C, C++ Stack: React, Next.js, Node.js, AWS Tools: Figma, Docker, Discord, Notion, ERD Cloud AI: ChatGPT, Gemini, Claude 2025: LIKELION UNIV, 13th Cohort 2026: President, UnderDog Revolution</desc>
 <defs>
+  <linearGradient id="bg" x2=".94" y2=".45"><stop stop-color="#231520"/><stop offset=".64" stop-color="#160f19"/><stop offset="1" stop-color="#1b111c"/></linearGradient>
+  <linearGradient id="edge" x2="1" y2=".75"><stop stop-color="#bf6088"/><stop offset=".6" stop-color="#64364f"/><stop offset="1" stop-color="#a65679"/></linearGradient>
   <clipPath id="window"><rect x=".75" y=".75" width="798.5" height="476.5" rx="10"/></clipPath>
 </defs>
 <g clip-path="url(#window)">
-<rect width="800" height="478" fill="#17151b"/>
-<path fill="#241f27" d="M0 0H800V32H0Z"/>
-<path d="M0 32.5H800" stroke="#493941"/>
-<path d="M15 12l5 5-5 5m7 0h6" stroke="#d8adbe" stroke-width="2" fill="none"/>
-<text x="36" y="21" fill="#debbca" font-size="12" font-weight="700">zsh</text>
-<path d="M69 9v15" stroke="#69535e"/>
-<text x="82" y="21" fill="#c1aab5" font-size="12" font-weight="700">junsu@zugzwang24: ~</text>
+<rect width="800" height="478" fill="url(#bg)"/>
+<path fill="#321d2c" d="M0 0H800V32H0Z"/>
+<path d="M0 32.5H800" stroke="#703852"/>
+<path d="M15 12l5 5-5 5m7 0h6" stroke="#ff86b1" stroke-width="2" fill="none"/>
+<text x="36" y="21" fill="#ffc2d9" font-size="12" font-weight="700">zsh</text>
+<path d="M69 9v15" stroke="#89506b"/>
+<text x="82" y="21" fill="#eec0d3" font-size="12" font-weight="700">junsu@zugzwang24: ~</text>
 <g transform="translate(733 11)">
-<path d="M0 10h10m12-9h9v9h-9Z" fill="none" stroke="#b49ca9" stroke-width="1.4"/>
-<path d="M47 2l7 7m0-7-7 7" stroke="#b49ca9" stroke-width="1.5"/>
+<path d="M0 10h10m12-9h9v9h-9Z" fill="none" stroke="#d9a1bd" stroke-width="1.4"/>
+<rect x="41" y="-4" width="19" height="19" rx="4" fill="#a73d69"/>
+<path d="M47 2l7 7m0-7-7 7" stroke="#fff1fa" stroke-width="1.5"/>
 </g>
-<text x="24" y="67" fill="#e7e3e6" font-size="17" font-weight="700"><tspan fill="#d8adbe">junsu</tspan><tspan fill="#bda4b0">@</tspan>zugzwang24:<tspan fill="#d8adbe">~</tspan><tspan fill="#d8adbe">$</tspan>  <tspan fill="#e7e3e6">neofetch</tspan> <tspan fill="#d8adbe">--bocchi</tspan></text>
+<text x="24" y="67" fill="#ffedf4" font-size="17" font-weight="700"><tspan fill="#ff86b1">junsu</tspan><tspan fill="#ffc3d9">@</tspan>zugzwang24:<tspan fill="#95d8ff">~</tspan><tspan fill="#ff86b1">$</tspan>  <tspan fill="#fff2f7">neofetch</tspan> <tspan fill="#95d8ff">--bocchi</tspan></text>
 <g transform="translate(27 155) scale(6)" shape-rendering="crispEdges">
 <path fill="#cca9b7" d="M9 0h6v1H9ZM7 1h10v1H7ZM6 2h12v1H6ZM7 3h12v1H7ZM10 4h10v1H10ZM10 5h10v1H10ZM4 6h3v1H4ZM10 6h10v1H10ZM4 7h5v1H4ZM10 7h3v1H10ZM15 7h5v1H15ZM4 8h3v1H4ZM11 8h1v1H11ZM17 8h3v1H17ZM4 9h2v1H4ZM18 9h2v1H18ZM4 10h2v1H4ZM18 10h2v1H18ZM28 10h5v1H28ZM4 11h2v1H4ZM18 11h2v1H18ZM27 11h5v1H27ZM4 12h2v1H4ZM18 12h2v1H18ZM26 12h5v1H26ZM3 13h3v1H3ZM18 13h3v1H18ZM27 13h3v1H27ZM3 14h4v1H3ZM17 14h4v1H17ZM28 14h1v1H28ZM3 15h3v1H3ZM8 15h8v1H8ZM18 15h3v1H18ZM3 16h2v1H3ZM19 16h2v1H19ZM3 17h2v1H3ZM19 17h2v1H19ZM3 18h1v1H3ZM5 18h2v1H5ZM3 19h1v1H3ZM5 19h3v1H5ZM3 20h1v1H3ZM5 20h3v1H5ZM21 20h3v1H21ZM5 21h8v1H5ZM20 21h4v1H20ZM4 22h5v1H4ZM13 22h1v1H13ZM19 22h4v1H19ZM3 23h1v1H3ZM6 23h2v1H6ZM19 23h2v1H19ZM2 24h1v1H2ZM1 25h1v1H1ZM0 26h1v1H0ZM14 26h1v1H14ZM0 27h1v1H0ZM13 27h1v1H13ZM0 28h1v1H0ZM12 28h1v1H12ZM14 28h4v1H14ZM0 29h1v1H0ZM11 29h1v1H11ZM1 30h1v1H1ZM11 30h1v1H11ZM2 31h2v1H2ZM9 31h2v1H9ZM4 32h5v1H4ZM6 34h6v1H6ZM13 34h6v1H13ZM6 35h6v1H6ZM13 35h6v1H13Z"/>
 <path fill="#e8dfe2" d="M4 3h3v1H4ZM4 4h3v1H4ZM4 5h3v1H4ZM9 7h1v1H9ZM13 7h2v1H13ZM7 8h4v1H7ZM12 8h5v1H12ZM6 9h2v1H6ZM10 9h4v1H10ZM16 9h2v1H16ZM6 10h2v1H6ZM10 10h4v1H10ZM16 10h2v1H16ZM6 11h2v1H6ZM10 11h4v1H10ZM16 11h2v1H16ZM8 12h8v1H8ZM6 13h5v1H6ZM13 13h5v1H13ZM7 14h10v1H7ZM26 14h1v1H26ZM25 15h1v1H25ZM23 16h2v1H23ZM21 17h2v1H21ZM20 18h4v1H20ZM19 19h1v1H19ZM21 19h3v1H21ZM17 20h2v1H17ZM16 21h1v1H16ZM14 22h2v1H14ZM8 23h2v1H8ZM13 23h1v1H13ZM7 24h3v1H7ZM11 24h2v1H11ZM7 25h2v1H7ZM10 25h1v1H10ZM6 27h1v1H6ZM7 28h1v1H7ZM8 29h1v1H8Z"/>
@@ -24,21 +27,21 @@
 <path fill="#251f27" d="M8 9h2v1H8ZM14 9h2v1H14ZM8 10h2v1H8ZM14 10h2v1H14ZM8 11h2v1H8ZM14 11h2v1H14ZM11 13h2v1H11Z"/>
 <path fill="#957582" d="M6 12h2v1H6ZM16 12h2v1H16ZM7 16h4v1H7ZM13 16h4v1H13ZM6 17h5v1H6ZM13 17h5v1H13ZM7 18h12v1H7ZM8 19h4v1H8ZM13 19h6v1H13ZM9 20h8v1H9ZM13 21h3v1H13ZM17 23h2v1H17ZM16 24h4v1H16ZM15 25h4v1H15ZM15 26h4v1H15ZM7 27h1v1H7ZM15 27h3v1H15ZM8 28h1v1H8ZM13 29h5v1H13ZM13 30h5v1H13ZM13 31h5v1H13ZM10 32h2v1H10ZM13 32h5v1H13ZM8 33h4v1H8ZM13 33h5v1H13Z"/>
 </g>
-<text x="253" y="105" fill="#e7e3e6" font-size="19" font-weight="700"><tspan fill="#d8adbe">junsu</tspan><tspan fill="#bda4b0">@</tspan>zugzwang24</text>
-<path d="M253 119h521" stroke="#493b45" stroke-dasharray="5 3"/>
-<text x="253" y="146" fill="#d8adbe" font-size="16" font-weight="700">OS:</text><text x="356" y="146" fill="#e7e3e6" font-size="16">Arch Linux</text>
-<text x="253" y="171" fill="#d8adbe" font-size="16" font-weight="700">Host:</text><text x="356" y="171" fill="#e7e3e6" font-size="16">Korea University Sejong Campus</text>
-<text x="253" y="196" fill="#d8adbe" font-size="16" font-weight="700">Degree:</text><text x="356" y="196" fill="#e7e3e6" font-size="16">Computer Science and Software Engineering</text>
-<text x="253" y="221" fill="#d8adbe" font-size="16" font-weight="700">Location:</text><text x="356" y="221" fill="#e7e3e6" font-size="16">Secret ;)</text>
-<text x="253" y="246" fill="#d8adbe" font-size="16" font-weight="700">Editor:</text><text x="356" y="246" fill="#e7e3e6" font-size="16">VS Code</text>
-<text x="253" y="271" fill="#d8adbe" font-size="16" font-weight="700">Job:</text><text x="356" y="271" fill="#e7e3e6" font-size="16">Guitarist</text>
-<text x="253" y="305" fill="#d8adbe" font-size="16" font-weight="700">Lang:</text><text x="356" y="305" fill="#e7e3e6" font-size="16">JavaScript, TypeScript, Python, C, C++</text>
-<text x="253" y="330" fill="#d8adbe" font-size="16" font-weight="700">Stack:</text><text x="356" y="330" fill="#e7e3e6" font-size="16">React, Next.js, Node.js, AWS</text>
-<text x="253" y="355" fill="#d8adbe" font-size="16" font-weight="700">Tools:</text><text x="356" y="355" fill="#e7e3e6" font-size="16">Figma, Docker, Discord, Notion, ERD Cloud</text>
-<text x="253" y="380" fill="#d8adbe" font-size="16" font-weight="700">AI:</text><text x="356" y="380" fill="#e7e3e6" font-size="16">ChatGPT, Gemini, Claude</text>
-<path d="M253 399h521" stroke="#493b45" stroke-dasharray="5 3"/>
-<text x="253" y="426" fill="#d8adbe" font-size="16" font-weight="700">2025:</text><text x="356" y="426" fill="#e7e3e6" font-size="16">LIKELION UNIV, 13th Cohort</text>
-<text x="253" y="451" fill="#d8adbe" font-size="16" font-weight="700">2026:</text><text x="356" y="451" fill="#e7e3e6" font-size="16">President, UnderDog Revolution</text>
+<text x="253" y="105" fill="#ffedf4" font-size="19" font-weight="700"><tspan fill="#ff86b1">junsu</tspan><tspan fill="#ffc3d9">@</tspan>zugzwang24</text>
+<path d="M253 119h521" stroke="#62354f" stroke-dasharray="5 3"/>
+<text x="253" y="146" fill="#ff86b1" font-size="16" font-weight="700">OS:</text><text x="356" y="146" fill="#ffedf4" font-size="16">Arch Linux</text>
+<text x="253" y="171" fill="#ff86b1" font-size="16" font-weight="700">Host:</text><text x="356" y="171" fill="#ffedf4" font-size="16">Korea University Sejong Campus</text>
+<text x="253" y="196" fill="#ff86b1" font-size="16" font-weight="700">Degree:</text><text x="356" y="196" fill="#ffedf4" font-size="16">Computer Science and Software Engineering</text>
+<text x="253" y="221" fill="#ff86b1" font-size="16" font-weight="700">Location:</text><text x="356" y="221" fill="#ffedf4" font-size="16">Secret ;)</text>
+<text x="253" y="246" fill="#ff86b1" font-size="16" font-weight="700">Editor:</text><text x="356" y="246" fill="#ffedf4" font-size="16">VS Code</text>
+<text x="253" y="271" fill="#ff86b1" font-size="16" font-weight="700">Job:</text><text x="356" y="271" fill="#ffcf85" font-size="16" font-weight="700">Guitarist</text>
+<text x="253" y="305" fill="#ff86b1" font-size="16" font-weight="700">Lang:</text><text x="356" y="305" fill="#ffedf4" font-size="16">JavaScript, TypeScript, Python, C, C++</text>
+<text x="253" y="330" fill="#ff86b1" font-size="16" font-weight="700">Stack:</text><text x="356" y="330" fill="#ffedf4" font-size="16">React, Next.js, Node.js, AWS</text>
+<text x="253" y="355" fill="#ff86b1" font-size="16" font-weight="700">Tools:</text><text x="356" y="355" fill="#ffedf4" font-size="16">Figma, Docker, Discord, Notion, ERD Cloud</text>
+<text x="253" y="380" fill="#ff86b1" font-size="16" font-weight="700">AI:</text><text x="356" y="380" fill="#ffedf4" font-size="16">ChatGPT, Gemini, Claude</text>
+<path d="M253 399h521" stroke="#62354f" stroke-dasharray="5 3"/>
+<text x="253" y="426" fill="#95d8ff" font-size="16" font-weight="700">2025:</text><text x="356" y="426" fill="#ffedf4" font-size="16">LIKELION UNIV, 13th Cohort</text>
+<text x="253" y="451" fill="#95d8ff" font-size="16" font-weight="700">2026:</text><text x="356" y="451" fill="#ffedf4" font-size="16">President, UnderDog Revolution</text>
 </g>
-<rect x=".75" y=".75" width="798.5" height="476.5" rx="10" stroke="#59434f" stroke-width="1.25" fill="none"/>
+<rect x=".75" y=".75" width="798.5" height="476.5" rx="10" stroke="url(#edge)" stroke-width="1.5" fill="none"/>
 </svg>

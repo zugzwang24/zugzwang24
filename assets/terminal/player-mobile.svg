@@ -2,10 +2,12 @@
 <title id="title">sudo playlist --favorite</title>
 <desc id="desc">cool kids always gotta be so late</desc>
 <defs>
+  <linearGradient id="bg" x2=".94" y2=".45"><stop stop-color="#231520"/><stop offset=".64" stop-color="#160f19"/><stop offset="1" stop-color="#1b111c"/></linearGradient>
+  <linearGradient id="edge" x2="1" y2=".75"><stop stop-color="#bf6088"/><stop offset=".6" stop-color="#64364f"/><stop offset="1" stop-color="#a65679"/></linearGradient>
   <clipPath id="window"><rect x=".75" y=".75" width="358.5" height="92.5" rx="10"/></clipPath>
 </defs>
 <g clip-path="url(#window)">
-<rect width="360" height="94" fill="#17151b"/>
+<rect width="360" height="94" fill="url(#bg)"/>
 <style>
     @media (prefers-reduced-motion: no-preference) {
       #reveal { animation: type 12s steps(24,end) infinite }
@@ -23,17 +25,17 @@
     @keyframes beat { from {transform:scaleY(.32)} to {transform:scaleY(1)} }
   </style>
   <clipPath id="typing"><rect id="reveal" x="90" y="6" width="203" height="32"/></clipPath>
-  <text x="14" y="25" fill="#e7e3e6" font-size="14" font-weight="700"><tspan fill="#d8adbe">junsu</tspan>:<tspan fill="#d8adbe">~</tspan>$</text>
-  <text x="90" y="25" fill="#e7e3e6" font-size="14" textLength="203" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">sudo playlist --favorite</text>
-  <rect id="input" x="91" y="13" width="8" height="15" opacity="0" fill="#d8adbe"/>
+  <text x="14" y="25" fill="#ffedf4" font-size="14" font-weight="700"><tspan fill="#ff86b1">junsu</tspan>:<tspan fill="#95d8ff">~</tspan>$</text>
+  <text x="90" y="25" fill="#ffedf4" font-size="14" textLength="203" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">sudo playlist --favorite</text>
+  <rect id="input" x="91" y="13" width="8" height="15" opacity="0" fill="#ff86b1"/>
   <g id="output">
-    <path d="M16 40v12l10-6Z" fill="#d8adbe"/>
-    <text x="36" y="51" fill="#d8adbe" font-size="14" font-weight="700">cool kids always gotta be so late</text>
+    <path d="M16 40v12l10-6Z" fill="#ffcf85"/>
+    <text x="36" y="51" fill="#ffabc9" font-size="14" font-weight="700">cool kids always gotta be so late</text>
   </g>
   <g id="ready">
-    <text x="14" y="77" fill="#e7e3e6" font-size="14" font-weight="700"><tspan fill="#d8adbe">junsu</tspan>:<tspan fill="#d8adbe">~</tspan>$</text>
-    <rect id="cursor" x="90" y="65" width="8" height="15" fill="#d8adbe"/>
+    <text x="14" y="77" fill="#ffedf4" font-size="14" font-weight="700"><tspan fill="#ff86b1">junsu</tspan>:<tspan fill="#95d8ff">~</tspan>$</text>
+    <rect id="cursor" x="90" y="65" width="8" height="15" fill="#ff86b1"/>
   </g>
 </g>
-<rect x=".75" y=".75" width="358.5" height="92.5" rx="10" stroke="#59434f" stroke-width="1.25" fill="none"/>
+<rect x=".75" y=".75" width="358.5" height="92.5" rx="10" stroke="url(#edge)" stroke-width="1.5" fill="none"/>
 </svg>

@@ -22,50 +22,54 @@ const profile = {
 const command = 'sudo playlist --favorite';
 const answer = 'cool kids always gotta be so late';
 const user = 'junsu', host = 'zugzwang24';
-const pink = '#d8adbe', white = '#e7e3e6';
+const pink = '#ff86b1', white = '#ffedf4', blue = '#95d8ff', gold = '#ffcf85';
 const fonts = "ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, monospace";
 const text = (x,y,s,fill = white,size = 13,bold = false) =>
   `<text x="${x}" y="${y}" fill="${fill}" font-size="${size}"${bold?' font-weight="700"':''}>${s}</text>`;
-const rule = (x,y,length) => `<path d="M${x} ${y}h${length}" stroke="#493b45" stroke-dasharray="5 3"/>`;
-const account = `<tspan fill="${pink}">${user}</tspan><tspan fill="#bda4b0">@</tspan>${host}`;
-const prompt = account + `:<tspan fill="${pink}">~</tspan><tspan fill="${pink}">$</tspan>`;
+const rule = (x,y,length) => `<path d="M${x} ${y}h${length}" stroke="#62354f" stroke-dasharray="5 3"/>`;
+const account = `<tspan fill="${pink}">${user}</tspan><tspan fill="#ffc3d9">@</tspan>${host}`;
+const prompt = account + `:<tspan fill="${blue}">~</tspan><tspan fill="${pink}">$</tspan>`;
 function frame(w,h,title,desc,contents) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="${fonts}" role="img" aria-labelledby="title desc">
 <title id="title">${title}</title>
 <desc id="desc">${desc}</desc>
 <defs>
+  <linearGradient id="bg" x2=".94" y2=".45"><stop stop-color="#231520"/><stop offset=".64" stop-color="#160f19"/><stop offset="1" stop-color="#1b111c"/></linearGradient>
+  <linearGradient id="edge" x2="1" y2=".75"><stop stop-color="#bf6088"/><stop offset=".6" stop-color="#64364f"/><stop offset="1" stop-color="#a65679"/></linearGradient>
   <clipPath id="window"><rect x=".75" y=".75" width="${w-1.5}" height="${h-1.5}" rx="10"/></clipPath>
 </defs>
 <g clip-path="url(#window)">
-<rect width="${w}" height="${h}" fill="#17151b"/>
+<rect width="${w}" height="${h}" fill="url(#bg)"/>
 ${contents}
 </g>
-<rect x=".75" y=".75" width="${w-1.5}" height="${h-1.5}" rx="10" stroke="#59434f" stroke-width="1.25" fill="none"/>
+<rect x=".75" y=".75" width="${w-1.5}" height="${h-1.5}" rx="10" stroke="url(#edge)" stroke-width="1.5" fill="none"/>
 </svg>\n`;
 }
 
 function titleBar(w) {
-  return `<path fill="#241f27" d="M0 0H${w}V32H0Z"/>
-<path d="M0 32.5H${w}" stroke="#493941"/>
+  return `<path fill="#321d2c" d="M0 0H${w}V32H0Z"/>
+<path d="M0 32.5H${w}" stroke="#703852"/>
 <path d="M15 12l5 5-5 5m7 0h6" stroke="${pink}" stroke-width="2" fill="none"/>
-${text(36,21, 'zsh', '#debbca',12,true)}
-<path d="M69 9v15" stroke="#69535e"/>
-${text(82,21,user+'@'+host+': ~', '#c1aab5',12,true)}
+${text(36,21, 'zsh', '#ffc2d9',12,true)}
+<path d="M69 9v15" stroke="#89506b"/>
+${text(82,21,user+'@'+host+': ~', '#eec0d3',12,true)}
 <g transform="translate(${w-67} 11)">
-<path d="M0 10h10m12-9h9v9h-9Z" fill="none" stroke="#b49ca9" stroke-width="1.4"/>
-<path d="M47 2l7 7m0-7-7 7" stroke="#b49ca9" stroke-width="1.5"/>
+<path d="M0 10h10m12-9h9v9h-9Z" fill="none" stroke="#d9a1bd" stroke-width="1.4"/>
+<rect x="41" y="-4" width="19" height="19" rx="4" fill="#a73d69"/>
+<path d="M47 2l7 7m0-7-7 7" stroke="#fff1fa" stroke-width="1.5"/>
 </g>`;
 }
 function row(x,y,key,gap,lines=[profile[key]],size=13) {
-  return text(x,y,key+':',pink,size,true) + lines.map((value,i) =>
-    text(x+gap,y+18*i,value,white,size)).join('');
+  const shade = /^20/.test(key) ? blue : pink;
+  return text(x,y,key+':',shade,size,true) + lines.map((value,i) =>
+    text(x+gap,y+18*i,value,key==='Job'?gold:white,size,key==='Job')).join('');
 }
 const desktopWidth = 800;
 function introduction(mobile) {
   const w = mobile ? 360 : desktopWidth;
   const body = [
     titleBar(w),
-    text(mobile?14:24,mobile?58:67,prompt+'  <tspan fill="#e7e3e6">neofetch</tspan> <tspan fill="'+pink+'">--bocchi</tspan>',white,mobile?13:17,true)
+    text(mobile?14:24,mobile?58:67,prompt+'  <tspan fill="#fff2f7">neofetch</tspan> <tspan fill="'+blue+'">--bocchi</tspan>',white,mobile?13:17,true)
   ];
   if (mobile) {
     body.push(
@@ -104,7 +108,7 @@ function introduction(mobile) {
 // A separate command-only panel. All text is visible without CSS animation.
 function playlist(mobile) {
   const w = mobile ? 360 : desktopWidth, x = mobile ? 14 : 24;
-  const prefix = mobile ? '<tspan fill="'+pink+'">junsu</tspan>:<tspan fill="'+pink+'">~</tspan>$' : prompt;
+  const prefix = mobile ? '<tspan fill="'+pink+'">junsu</tspan>:<tspan fill="'+blue+'">~</tspan>$' : prompt;
   const size = mobile ? 14 : 17;
   const step = size * 0.605;
   const start = x + Math.round((mobile ? 9 : 20) * step);
@@ -112,7 +116,7 @@ function playlist(mobile) {
   const spacing = mobile ? 26 : 31;
   const baseline = mobile ? 25 : 30;
   const equalizer = [6,12,20,13,24,19,11,16,29,23,13,9,17,10,5].map((height,i) =>
-    `<rect x="${w-105+i*5.5}" y="${54-height/2}" width="3" height="${height}" rx="1.5" fill="${pink}" style="animation-delay:-${(i*37)%71/100}s"/>`
+    `<rect x="${w-105+i*5.5}" y="${54-height/2}" width="3" height="${height}" rx="1.5" fill="${i%3===0?'#ffb4cf':pink}" style="animation-delay:-${(i*37)%71/100}s"/>`
   ).join('');
   const contents = `<style>
     @media (prefers-reduced-motion: no-preference) {
@@ -135,8 +139,8 @@ function playlist(mobile) {
   <text x="${start}" y="${baseline}" fill="${white}" font-size="${size}" textLength="${length}" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">${command}</text>
   <rect id="input" x="${start+1}" y="${baseline-size+2}" width="${Math.round(step)}" height="${size+1}" opacity="0" fill="${pink}"/>
   <g id="output">
-    <path d="M${x+2} ${baseline+spacing-11}v12l10-6Z" fill="${pink}"/>
-    ${text(x+22,baseline+spacing,answer,pink,size,true)}${mobile?'':'\n    <g id="bars">'+equalizer+'</g>'}
+    <path d="M${x+2} ${baseline+spacing-11}v12l10-6Z" fill="${gold}"/>
+    ${text(x+22,baseline+spacing,answer,'#ffabc9',size,true)}${mobile?'':'\n    <g id="bars">'+equalizer+'</g>'}
   </g>
   <g id="ready">
     ${text(x,baseline+2*spacing,prefix,white,size,true)}

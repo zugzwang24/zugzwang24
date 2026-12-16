@@ -2,10 +2,12 @@
 <title id="title">sudo playlist --favorite</title>
 <desc id="desc">cool kids always gotta be so late</desc>
 <defs>
+  <linearGradient id="bg" x2=".94" y2=".45"><stop stop-color="#231520"/><stop offset=".64" stop-color="#160f19"/><stop offset="1" stop-color="#1b111c"/></linearGradient>
+  <linearGradient id="edge" x2="1" y2=".75"><stop stop-color="#bf6088"/><stop offset=".6" stop-color="#64364f"/><stop offset="1" stop-color="#a65679"/></linearGradient>
   <clipPath id="window"><rect x=".75" y=".75" width="798.5" height="110.5" rx="10"/></clipPath>
 </defs>
 <g clip-path="url(#window)">
-<rect width="800" height="112" fill="#17151b"/>
+<rect width="800" height="112" fill="url(#bg)"/>
 <style>
     @media (prefers-reduced-motion: no-preference) {
       #reveal { animation: type 12s steps(24,end) infinite }
@@ -23,18 +25,18 @@
     @keyframes beat { from {transform:scaleY(.32)} to {transform:scaleY(1)} }
   </style>
   <clipPath id="typing"><rect id="reveal" x="230" y="6" width="247" height="32"/></clipPath>
-  <text x="24" y="30" fill="#e7e3e6" font-size="17" font-weight="700"><tspan fill="#d8adbe">junsu</tspan><tspan fill="#bda4b0">@</tspan>zugzwang24:<tspan fill="#d8adbe">~</tspan><tspan fill="#d8adbe">$</tspan></text>
-  <text x="230" y="30" fill="#e7e3e6" font-size="17" textLength="247" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">sudo playlist --favorite</text>
-  <rect id="input" x="231" y="15" width="10" height="18" opacity="0" fill="#d8adbe"/>
+  <text x="24" y="30" fill="#ffedf4" font-size="17" font-weight="700"><tspan fill="#ff86b1">junsu</tspan><tspan fill="#ffc3d9">@</tspan>zugzwang24:<tspan fill="#95d8ff">~</tspan><tspan fill="#ff86b1">$</tspan></text>
+  <text x="230" y="30" fill="#ffedf4" font-size="17" textLength="247" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">sudo playlist --favorite</text>
+  <rect id="input" x="231" y="15" width="10" height="18" opacity="0" fill="#ff86b1"/>
   <g id="output">
-    <path d="M26 50v12l10-6Z" fill="#d8adbe"/>
-    <text x="46" y="61" fill="#d8adbe" font-size="17" font-weight="700">cool kids always gotta be so late</text>
-    <g id="bars"><rect x="695" y="51" width="3" height="6" rx="1.5" fill="#d8adbe" style="animation-delay:-0s"/><rect x="700.5" y="48" width="3" height="12" rx="1.5" fill="#d8adbe" style="animation-delay:-0.37s"/><rect x="706" y="44" width="3" height="20" rx="1.5" fill="#d8adbe" style="animation-delay:-0.03s"/><rect x="711.5" y="47.5" width="3" height="13" rx="1.5" fill="#d8adbe" style="animation-delay:-0.4s"/><rect x="717" y="42" width="3" height="24" rx="1.5" fill="#d8adbe" style="animation-delay:-0.06s"/><rect x="722.5" y="44.5" width="3" height="19" rx="1.5" fill="#d8adbe" style="animation-delay:-0.43s"/><rect x="728" y="48.5" width="3" height="11" rx="1.5" fill="#d8adbe" style="animation-delay:-0.09s"/><rect x="733.5" y="46" width="3" height="16" rx="1.5" fill="#d8adbe" style="animation-delay:-0.46s"/><rect x="739" y="39.5" width="3" height="29" rx="1.5" fill="#d8adbe" style="animation-delay:-0.12s"/><rect x="744.5" y="42.5" width="3" height="23" rx="1.5" fill="#d8adbe" style="animation-delay:-0.49s"/><rect x="750" y="47.5" width="3" height="13" rx="1.5" fill="#d8adbe" style="animation-delay:-0.15s"/><rect x="755.5" y="49.5" width="3" height="9" rx="1.5" fill="#d8adbe" style="animation-delay:-0.52s"/><rect x="761" y="45.5" width="3" height="17" rx="1.5" fill="#d8adbe" style="animation-delay:-0.18s"/><rect x="766.5" y="49" width="3" height="10" rx="1.5" fill="#d8adbe" style="animation-delay:-0.55s"/><rect x="772" y="51.5" width="3" height="5" rx="1.5" fill="#d8adbe" style="animation-delay:-0.21s"/></g>
+    <path d="M26 50v12l10-6Z" fill="#ffcf85"/>
+    <text x="46" y="61" fill="#ffabc9" font-size="17" font-weight="700">cool kids always gotta be so late</text>
+    <g id="bars"><rect x="695" y="51" width="3" height="6" rx="1.5" fill="#ffb4cf" style="animation-delay:-0s"/><rect x="700.5" y="48" width="3" height="12" rx="1.5" fill="#ff86b1" style="animation-delay:-0.37s"/><rect x="706" y="44" width="3" height="20" rx="1.5" fill="#ff86b1" style="animation-delay:-0.03s"/><rect x="711.5" y="47.5" width="3" height="13" rx="1.5" fill="#ffb4cf" style="animation-delay:-0.4s"/><rect x="717" y="42" width="3" height="24" rx="1.5" fill="#ff86b1" style="animation-delay:-0.06s"/><rect x="722.5" y="44.5" width="3" height="19" rx="1.5" fill="#ff86b1" style="animation-delay:-0.43s"/><rect x="728" y="48.5" width="3" height="11" rx="1.5" fill="#ffb4cf" style="animation-delay:-0.09s"/><rect x="733.5" y="46" width="3" height="16" rx="1.5" fill="#ff86b1" style="animation-delay:-0.46s"/><rect x="739" y="39.5" width="3" height="29" rx="1.5" fill="#ff86b1" style="animation-delay:-0.12s"/><rect x="744.5" y="42.5" width="3" height="23" rx="1.5" fill="#ffb4cf" style="animation-delay:-0.49s"/><rect x="750" y="47.5" width="3" height="13" rx="1.5" fill="#ff86b1" style="animation-delay:-0.15s"/><rect x="755.5" y="49.5" width="3" height="9" rx="1.5" fill="#ff86b1" style="animation-delay:-0.52s"/><rect x="761" y="45.5" width="3" height="17" rx="1.5" fill="#ffb4cf" style="animation-delay:-0.18s"/><rect x="766.5" y="49" width="3" height="10" rx="1.5" fill="#ff86b1" style="animation-delay:-0.55s"/><rect x="772" y="51.5" width="3" height="5" rx="1.5" fill="#ff86b1" style="animation-delay:-0.21s"/></g>
   </g>
   <g id="ready">
-    <text x="24" y="92" fill="#e7e3e6" font-size="17" font-weight="700"><tspan fill="#d8adbe">junsu</tspan><tspan fill="#bda4b0">@</tspan>zugzwang24:<tspan fill="#d8adbe">~</tspan><tspan fill="#d8adbe">$</tspan></text>
-    <rect id="cursor" x="230" y="77" width="10" height="18" fill="#d8adbe"/>
+    <text x="24" y="92" fill="#ffedf4" font-size="17" font-weight="700"><tspan fill="#ff86b1">junsu</tspan><tspan fill="#ffc3d9">@</tspan>zugzwang24:<tspan fill="#95d8ff">~</tspan><tspan fill="#ff86b1">$</tspan></text>
+    <rect id="cursor" x="230" y="77" width="10" height="18" fill="#ff86b1"/>
   </g>
 </g>
-<rect x=".75" y=".75" width="798.5" height="110.5" rx="10" stroke="#59434f" stroke-width="1.25" fill="none"/>
+<rect x=".75" y=".75" width="798.5" height="110.5" rx="10" stroke="url(#edge)" stroke-width="1.5" fill="none"/>
 </svg>
