@@ -5,14 +5,14 @@
 
 <div align="left">
   <picture>
-    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/terminal/profile-mobile.svg">
-    <img src="./assets/terminal/profile.svg" width="100%"
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/terminal/neofetch-mobile.svg">
+    <img src="./assets/terminal/neofetch.svg" width="100%"
          alt="Junsu's terminal with a pixel icon of Bocchi. Host: Korea University Sejong Campus. Location: Secret ;) Editor: VS Code. Job: Guitarist. Languages: JavaScript, TypeScript, Python, C, C++. Stack: React, Next.js, Node.js, AWS. Tools: Figma, Docker, Discord, Notion, ERD Cloud. AI: ChatGPT, Gemini, Claude. 2025: LIKELION UNIV, 13th Cohort. 2026: President, UnderDog Revolution.">
   </picture>
   <br>
   <picture>
-    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/terminal/playlist-mobile.svg">
-    <img src="./assets/terminal/playlist.svg" width="100%"
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/terminal/player-mobile.svg">
+    <img src="./assets/terminal/player.svg" width="100%"
          alt="sudo playlist --favorite → cool kids always gotta be so late">
   </picture>
 </div>

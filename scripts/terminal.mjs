@@ -151,7 +151,7 @@ function playlist(mobile) {
 }
 for (const mobile of [false,true]) {
   const suffix = mobile ? '-mobile.svg' : '.svg';
-  for (const [name,draw] of [['profile',introduction],['playlist',playlist]]) {
+  for (const [name,draw] of [['neofetch',introduction],['player',playlist]]) {
     await writeFile(new URL(name + suffix, dir),draw(mobile));
   }
 }
