@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="94" viewBox="0 0 620 94" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, monospace" role="img" aria-labelledby="title desc">
+<title id="title">sudo playlist --favorite</title>
+<desc id="desc">cool kids always gotta be so late</desc>
+<defs>
+  <linearGradient id="bg" x2=".94" y2=".45"><stop stop-color="#231520"/><stop offset=".64" stop-color="#160f19"/><stop offset="1" stop-color="#1b111c"/></linearGradient>
+  <linearGradient id="edge" x2="1" y2=".75"><stop stop-color="#bf6088"/><stop offset=".6" stop-color="#64364f"/><stop offset="1" stop-color="#a65679"/></linearGradient>
+  <clipPath id="window"><rect x=".75" y=".75" width="618.5" height="92.5" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#window)">
+<rect width="620" height="94" fill="url(#bg)"/>
+<style>
+    @media (prefers-reduced-motion: no-preference) {
+      #reveal { animation: type 12s steps(24,end) infinite }
+      #input { animation: move 12s steps(24,end) infinite }
+      #cursor { animation: blink 1s step-end infinite }
+      #output { animation: reply 12s linear infinite }
+      #ready { animation: ready 12s linear infinite }
+      #bars rect { transform-box:fill-box;transform-origin:center;animation:beat .65s ease-in-out alternate infinite }
+    }
+    @keyframes type { 0%,4% {width:0} 21%,100% {width:202.79999999999998px} }
+    @keyframes move { 0%,4% {transform:translateX(0)} 21%,100% {transform:translateX(202.79999999999998px)} 0%,23%{opacity:1}23.1%,100%{opacity:0} }
+    @keyframes reply { 0%,23% {opacity:0} 25%,98%{opacity:1} 100%{opacity:0} }
+    @keyframes ready { 0%,27%{opacity:0} 28%,98%{opacity:1} 100%{opacity:0} }
+    @keyframes blink { 50%{opacity:0} }
+    @keyframes beat { from {transform:scaleY(.32)} to {transform:scaleY(1)} }
+  </style>
+  <clipPath id="typing"><rect id="reveal" x="186" y="6" width="202.79999999999998" height="27"/></clipPath>
+  <text x="18" y="25" fill="#ffedf4" font-size="14" font-weight="700"><tspan fill="#ff86b1">junsu</tspan><tspan fill="#ffc3d9">@</tspan>zugzwang24:<tspan fill="#95d8ff">~</tspan><tspan fill="#ff86b1">$</tspan></text>
+  <text x="186" y="25" fill="#ffedf4" font-size="14" textLength="202.79999999999998" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">sudo playlist --favorite</text>
+  <rect id="input" x="187" y="13" width="8" height="15" opacity="0" fill="#ff86b1"/>
+  <g id="output">
+    <path d="M20 40v12l10-6Z" fill="#ffcf85"/>
+    <text x="40" y="51" fill="#ffabc9" font-size="14" font-weight="700">cool kids always gotta be so late</text>
+    <g id="bars"><rect x="515" y="40" width="3" height="6" rx="1.5" fill="#ffb4cf" style="animation-delay:-0s"/><rect x="520.5" y="37" width="3" height="12" rx="1.5" fill="#ff86b1" style="animation-delay:-0.37s"/><rect x="526" y="33" width="3" height="20" rx="1.5" fill="#ff86b1" style="animation-delay:-0.03s"/><rect x="531.5" y="36.5" width="3" height="13" rx="1.5" fill="#ffb4cf" style="animation-delay:-0.4s"/><rect x="537" y="31" width="3" height="24" rx="1.5" fill="#ff86b1" style="animation-delay:-0.06s"/><rect x="542.5" y="33.5" width="3" height="19" rx="1.5" fill="#ff86b1" style="animation-delay:-0.43s"/><rect x="548" y="37.5" width="3" height="11" rx="1.5" fill="#ffb4cf" style="animation-delay:-0.09s"/><rect x="553.5" y="35" width="3" height="16" rx="1.5" fill="#ff86b1" style="animation-delay:-0.46s"/><rect x="559" y="28.5" width="3" height="29" rx="1.5" fill="#ff86b1" style="animation-delay:-0.12s"/><rect x="564.5" y="31.5" width="3" height="23" rx="1.5" fill="#ffb4cf" style="animation-delay:-0.49s"/><rect x="570" y="36.5" width="3" height="13" rx="1.5" fill="#ff86b1" style="animation-delay:-0.15s"/><rect x="575.5" y="38.5" width="3" height="9" rx="1.5" fill="#ff86b1" style="animation-delay:-0.52s"/><rect x="581" y="34.5" width="3" height="17" rx="1.5" fill="#ffb4cf" style="animation-delay:-0.18s"/><rect x="586.5" y="38" width="3" height="10" rx="1.5" fill="#ff86b1" style="animation-delay:-0.55s"/><rect x="592" y="40.5" width="3" height="5" rx="1.5" fill="#ff86b1" style="animation-delay:-0.21s"/></g>
+  </g>
+  <g id="ready">
+    <text x="18" y="77" fill="#ffedf4" font-size="14" font-weight="700"><tspan fill="#ff86b1">junsu</tspan><tspan fill="#ffc3d9">@</tspan>zugzwang24:<tspan fill="#95d8ff">~</tspan><tspan fill="#ff86b1">$</tspan></text>
+    <rect id="cursor" x="186" y="65" width="8" height="15" fill="#ff86b1"/>
+  </g>
+</g>
+<rect x=".75" y=".75" width="618.5" height="92.5" rx="10" stroke="url(#edge)" stroke-width="1.5" fill="none"/>
+</svg>

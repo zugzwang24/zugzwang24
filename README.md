@@ -4,16 +4,16 @@
 </div>
 
 <div align="center">
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Doto&weight=700&size=32&duration=3500&pause=1200&color=D64B86&center=true&vCenter=true&repeat=true&width=700&height=60&lines=Hi%2C+I%27m+Junsu.;Web+Developer+%C2%B7+AI+Enthusiast"
-       alt="Hi, I'm Junsu. — Web Developer · AI Enthusiast">
-</div>
-
-<div align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./junsu-pink-tech-stack/assets/stack/tech-stack-mobile.svg">
-    <img src="./junsu-pink-tech-stack/assets/stack/tech-stack.svg" width="620" alt="Junsu의 기술 스택">
+    <source media="(max-width: 600px)" srcset="./assets/terminal/profile-mobile.svg">
+    <img src="./assets/terminal/profile.svg" width="620"
+         alt="Junsu's terminal with pixel art of Bocchi. Host: Korea University Sejong Campus. Location: Secret ;) Editor: VS Code. Job: Guitarist. Languages: JavaScript, TypeScript, Python, C, C++. Stack: React, Next.js, Node.js, AWS. Tools: Figma, Docker, Discord, Notion, ERD Cloud. AI: ChatGPT, Gemini, Claude. 2025: LIKELION UNIV, 13th Cohort. 2026: President, UnderDog Revolution.">
+  </picture>
+  <br>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/terminal/playlist-mobile.svg">
+    <img src="./assets/terminal/playlist.svg" width="620"
+         alt="sudo playlist --favorite → cool kids always gotta be so late">
   </picture>
 </div>
 
@@ -23,7 +23,6 @@
 </div>
 <!-- CONTRIBUTIONS:END -->
 
-</div>
 <!--
 **zugzwang24/zugzwang24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
