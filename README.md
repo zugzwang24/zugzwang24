@@ -1,20 +1,20 @@
 <div align="left">
-  <img src="https://drive.usercontent.google.com/download?id=1V-Rw_IIga3gJroRVf4kAAbxsPXLZ4YXz&amp;export=download"
-       width="100%" alt="고죠 히토리 봇치~">
-</div>
-
-<div align="left">
   <picture>
-    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/terminal/neofetch-mobile.svg">
-    <img src="./assets/terminal/neofetch.svg" width="100%"
-         alt="Junsu's terminal with a pixel icon of Bocchi. Host: Korea University Sejong Campus. Location: Secret ;) Editor: VS Code. Job: Guitarist. Languages: JavaScript, TypeScript, Python, C, C++. Stack: React, Next.js, Node.js, AWS. Tools: Figma, Docker, Discord, Notion, ERD Cloud. AI: ChatGPT, Gemini, Claude. 2025: LIKELION UNIV, 13th Cohort. 2026: President, UnderDog Revolution.">
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/terminal/neofetch-mobile.svg?v=3">
+    <img src="./assets/terminal/neofetch.svg?v=3" width="100%"
+         alt="Junsu's terminal with Bocchi holding a guitar. OS: Arch Linux. Host: Korea University Sejong Campus. Degree: Computer Science and Software Engineering. Location: Secret ;) Editor: VS Code. Job: Guitarist. Languages: JavaScript, TypeScript, Python, C, C++. Stack: React, Next.js, Node.js, AWS. Tools: Figma, Docker, Discord, Notion, ERD Cloud. AI: ChatGPT, Gemini, Claude. 2025: LIKELION UNIV, 13th Cohort. 2026: President, UnderDog Revolution.">
   </picture>
   <br>
   <picture>
-    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/terminal/player-mobile.svg">
-    <img src="./assets/terminal/player.svg" width="100%"
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/terminal/player-mobile.svg?v=3">
+    <img src="./assets/terminal/player.svg?v=3" width="100%"
          alt="sudo playlist --favorite → cool kids always gotta be so late">
   </picture>
+</div>
+
+<div align="left">
+  <img src="https://drive.usercontent.google.com/download?id=1V-Rw_IIga3gJroRVf4kAAbxsPXLZ4YXz&amp;export=download"
+       width="100%" alt="고죠 히토리 봇치~">
 </div>
 
 <!-- CONTRIBUTIONS:START -->
