@@ -1,25 +1,25 @@
-<div align="center">
+<div align="left">
   <img src="https://drive.usercontent.google.com/download?id=1V-Rw_IIga3gJroRVf4kAAbxsPXLZ4YXz&amp;export=download"
-       width="620" alt="고죠 히토리 봇치~">
+       width="100%" alt="고죠 히토리 봇치~">
 </div>
 
-<div align="center">
+<div align="left">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/terminal/profile-mobile.svg">
-    <img src="./assets/terminal/profile.svg" width="620"
-         alt="Junsu's terminal with pixel art of Bocchi. Host: Korea University Sejong Campus. Location: Secret ;) Editor: VS Code. Job: Guitarist. Languages: JavaScript, TypeScript, Python, C, C++. Stack: React, Next.js, Node.js, AWS. Tools: Figma, Docker, Discord, Notion, ERD Cloud. AI: ChatGPT, Gemini, Claude. 2025: LIKELION UNIV, 13th Cohort. 2026: President, UnderDog Revolution.">
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/terminal/profile-mobile.svg">
+    <img src="./assets/terminal/profile.svg" width="100%"
+         alt="Junsu's terminal with a pixel icon of Bocchi. Host: Korea University Sejong Campus. Location: Secret ;) Editor: VS Code. Job: Guitarist. Languages: JavaScript, TypeScript, Python, C, C++. Stack: React, Next.js, Node.js, AWS. Tools: Figma, Docker, Discord, Notion, ERD Cloud. AI: ChatGPT, Gemini, Claude. 2025: LIKELION UNIV, 13th Cohort. 2026: President, UnderDog Revolution.">
   </picture>
   <br>
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/terminal/playlist-mobile.svg">
-    <img src="./assets/terminal/playlist.svg" width="620"
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="./assets/terminal/playlist-mobile.svg">
+    <img src="./assets/terminal/playlist.svg" width="100%"
          alt="sudo playlist --favorite → cool kids always gotta be so late">
   </picture>
 </div>
 
 <!-- CONTRIBUTIONS:START -->
-<div align="center">
-  <img src="./assets/contributions/contributions.svg" width="620" alt="Junsu의 핑크 contribution 잔디와 뱀 애니메이션">
+<div align="left">
+  <img src="./assets/contributions/contributions.svg" width="100%" alt="Junsu의 핑크 contribution 잔디와 뱀 애니메이션">
 </div>
 <!-- CONTRIBUTIONS:END -->
 

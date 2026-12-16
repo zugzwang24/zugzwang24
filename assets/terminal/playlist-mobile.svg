@@ -17,16 +17,16 @@
       #ready { animation: ready 12s linear infinite }
       #bars rect { transform-box:fill-box;transform-origin:center;animation:beat .65s ease-in-out alternate infinite }
     }
-    @keyframes type { 0%,4% {width:0} 21%,100% {width:202.79999999999998px} }
-    @keyframes move { 0%,4% {transform:translateX(0)} 21%,100% {transform:translateX(202.79999999999998px)} 0%,23%{opacity:1}23.1%,100%{opacity:0} }
+    @keyframes type { 0%,4% {width:0} 21%,100% {width:203px} }
+    @keyframes move { 0%,4% {transform:translateX(0)} 21%,100% {transform:translateX(203px)} 0%,23%{opacity:1}23.1%,100%{opacity:0} }
     @keyframes reply { 0%,23% {opacity:0} 25%,98%{opacity:1} 100%{opacity:0} }
     @keyframes ready { 0%,27%{opacity:0} 28%,98%{opacity:1} 100%{opacity:0} }
     @keyframes blink { 50%{opacity:0} }
     @keyframes beat { from {transform:scaleY(.32)} to {transform:scaleY(1)} }
   </style>
-  <clipPath id="typing"><rect id="reveal" x="90" y="6" width="202.79999999999998" height="27"/></clipPath>
+  <clipPath id="typing"><rect id="reveal" x="90" y="6" width="203" height="32"/></clipPath>
   <text x="14" y="25" fill="#ffedf4" font-size="14" font-weight="700"><tspan fill="#ff86b1">junsu</tspan>:<tspan fill="#95d8ff">~</tspan>$</text>
-  <text x="90" y="25" fill="#ffedf4" font-size="14" textLength="202.79999999999998" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">sudo playlist --favorite</text>
+  <text x="90" y="25" fill="#ffedf4" font-size="14" textLength="203" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">sudo playlist --favorite</text>
   <rect id="input" x="91" y="13" width="8" height="15" opacity="0" fill="#ff86b1"/>
   <g id="output">
     <path d="M16 40v12l10-6Z" fill="#ffcf85"/>

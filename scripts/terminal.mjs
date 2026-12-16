@@ -50,31 +50,13 @@ function titleBar(w) {
 <path d="M0 32.5H${w}" stroke="#703852"/>
 <path d="M15 12l5 5-5 5m7 0h6" stroke="${pink}" stroke-width="2" fill="none"/>
 ${text(36,21, 'zsh', '#ffc2d9',12,true)}
-<g text-anchor="middle">${text(w/2,21,user+'@'+host+': ~', '#eec0d3',12,true)}</g>
+<path d="M69 9v15" stroke="#89506b"/>
+${text(82,21,user+'@'+host+': ~', '#eec0d3',12,true)}
 <g transform="translate(${w-67} 11)">
 <path d="M0 10h10m12-9h9v9h-9Z" fill="none" stroke="#d9a1bd" stroke-width="1.4"/>
 <rect x="41" y="-4" width="19" height="19" rx="4" fill="#a73d69"/>
 <path d="M47 2l7 7m0-7-7 7" stroke="#fff1fa" stroke-width="1.5"/>
 </g>`;
-}
-function artwork(x,y,scale) {
-  return `<g transform="translate(${x} ${y}) scale(${scale})">
-<defs>
-  <radialGradient id="aura"><stop stop-color="#a83d66" stop-opacity=".48"/><stop offset="1" stop-color="#98325c" stop-opacity="0"/></radialGradient>
-  <path id="spark" d="M-1-4h2v3h3v2H1v3h-2V1h-3v-2h3Z"/>
-</defs>
-<ellipse cx="43" cy="52" rx="53" ry="61" fill="url(#aura)"/>
-<g shape-rendering="crispEdges">
-<ellipse cx="41" cy="99" rx="32" ry="3" fill="#100b17"/>
-<use href="#spark" x="10" y="12" fill="${pink}"/>
-<use href="#spark" x="70" y="90" fill="${blue}"/>
-<use href="#spark" x="6" y="54" fill="${gold}"/>
-<use href="#spark" x="71" y="32" fill="#ffe2ed"/>
-<path d="M68 9l12-3v11h-2v1h-4v-4h4V9l-8 2v9h-2v1h-4v-4h4Z" fill="${pink}"/>
-<path d="M8 89v-7h2v2h3v2H9v5H5v-3h3Z" fill="${blue}"/>
-<path d="M47 1h2v2h-2zM80 37h2v2h-2zM8 42h2v2H8zM79 74h2v2h-2zM17 94h2v2h-2z" fill="#c15c85"/>
-${portrait()}
-</g></g>`;
 }
 function palette(x,y,size) {
   return swatches.map((c,i) =>
@@ -86,19 +68,20 @@ function row(x,y,key,gap,lines=[profile[key]],size=13) {
   return text(x,y,key+':',shade,size,true) + lines.map((value,i) =>
     text(x+gap,y+18*i,value,key==='Job'?gold:white,size,key==='Job')).join('');
 }
+const desktopWidth = 800;
 function introduction(mobile) {
-  const w = mobile ? 360 : 620;
+  const w = mobile ? 360 : desktopWidth;
   const body = [
     titleBar(w),
-    text(mobile?14:18,58,prompt+'  <tspan fill="#fff2f7">neofetch</tspan> <tspan fill="'+blue+'">--bocchi</tspan>',white,mobile?13:14,true)
+    text(mobile?14:24,mobile?58:67,prompt+'  <tspan fill="#fff2f7">neofetch</tspan> <tspan fill="'+blue+'">--bocchi</tspan>',white,mobile?13:17,true)
   ];
   if (mobile) {
     body.push(
-      artwork(8,79,1.27),
+      portrait(11,101,5.5),
       text(133,90,account,white,15,true), rule(133,101,207),
       row(133,121,'Host',51,['Korea University','Sejong Campus']),
       row(133,164,'Location',79), row(133,185,'Editor',79), row(133,206,'Job',79),
-      palette(22,217,10), rule(15,241,330),
+      palette(22,213,11), rule(15,241,330),
       row(15,264,'Lang',60,['JavaScript, TypeScript,','Python, C, C++'],14),
       row(15,305,'Stack',60,undefined,14),
       row(15,328,'Tools',60,['Figma, Docker, Discord,','Notion, ERD Cloud'],14),
@@ -107,29 +90,34 @@ function introduction(mobile) {
       row(15,409,'2025',60,undefined,14), row(15,432,'2026',60,undefined,14)
     );
   } else {
+    const left = 256;
+    const info = (y,key) => row(left,y,key,105,undefined,16);
     body.push(
-      artwork(9,82,2), palette(32,308,16),
-      text(198,90,account,white,16,true), rule(198,101,401),
-      row(198,122,'Host',82), row(198,143,'Location',82),
-      row(198,164,'Editor',82), row(198,185,'Job',82),
-      row(198,212,'Lang',82), row(198,233,'Stack',82),
-      row(198,254,'Tools',82), row(198,275,'AI',82),
-      rule(198,288,401),
-      row(198,308,'2025',82), row(198,329,'2026',82)
+      portrait(26,122,10), palette(46,327,20),
+      text(left,104,account,white,19,true), rule(left,117,w-left-26),
+      info(142,'Host'), info(166,'Location'), info(190,'Editor'), info(214,'Job'),
+      info(244,'Lang'), info(268,'Stack'), info(292,'Tools'), info(316,'AI'),
+      rule(left,332,w-left-26),
+      info(356,'2025'), info(380,'2026')
     );
   }
-  return frame(w,mobile?452:350,'Junsu | neofetch --bocchi',
-    ['Bocchi with her guitar.', ...['Host','Location','Editor','Job','Lang','Stack','Tools','AI','2025','2026']
+  return frame(w,mobile?452:402,'Junsu | neofetch --bocchi',
+    ['Bocchi in 20 by 17 pixels.', ...['Host','Location','Editor','Job','Lang','Stack','Tools','AI','2025','2026']
       .map(key=>key+': '+profile[key])].join(' '),body.join('\n'));
 }
 
 // A separate command-only panel. All text is visible without CSS animation.
 function playlist(mobile) {
-  const w = mobile?360:620, x = mobile?14:18;
+  const w = mobile ? 360 : desktopWidth, x = mobile ? 14 : 24;
   const prefix = mobile ? '<tspan fill="'+pink+'">junsu</tspan>:<tspan fill="'+blue+'">~</tspan>$' : prompt;
-  const start = x + (mobile?76:168), size = 14, length = command.length * 8.45;
+  const size = mobile ? 14 : 17;
+  const step = size * 0.605;
+  const start = x + Math.round((mobile ? 9 : 20) * step);
+  const length = Math.round(command.length * step);
+  const spacing = mobile ? 26 : 31;
+  const baseline = mobile ? 25 : 30;
   const equalizer = [6,12,20,13,24,19,11,16,29,23,13,9,17,10,5].map((height,i) =>
-    `<rect x="${w-105+i*5.5}" y="${43-height/2}" width="3" height="${height}" rx="1.5" fill="${i%3===0?'#ffb4cf':pink}" style="animation-delay:-${(i*37)%71/100}s"/>`
+    `<rect x="${w-105+i*5.5}" y="${54-height/2}" width="3" height="${height}" rx="1.5" fill="${i%3===0?'#ffb4cf':pink}" style="animation-delay:-${(i*37)%71/100}s"/>`
   ).join('');
   const contents = `<style>
     @media (prefers-reduced-motion: no-preference) {
@@ -147,19 +135,19 @@ function playlist(mobile) {
     @keyframes blink { 50%{opacity:0} }
     @keyframes beat { from {transform:scaleY(.32)} to {transform:scaleY(1)} }
   </style>
-  <clipPath id="typing"><rect id="reveal" x="${start}" y="6" width="${length}" height="27"/></clipPath>
-  ${text(x,25,prefix,white,size,true)}
-  <text x="${start}" y="25" fill="${white}" font-size="${size}" textLength="${length}" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">${command}</text>
-  <rect id="input" x="${start+1}" y="13" width="8" height="15" opacity="0" fill="${pink}"/>
+  <clipPath id="typing"><rect id="reveal" x="${start}" y="6" width="${length}" height="32"/></clipPath>
+  ${text(x,baseline,prefix,white,size,true)}
+  <text x="${start}" y="${baseline}" fill="${white}" font-size="${size}" textLength="${length}" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">${command}</text>
+  <rect id="input" x="${start+1}" y="${baseline-size+2}" width="${Math.round(step)}" height="${size+1}" opacity="0" fill="${pink}"/>
   <g id="output">
-    <path d="M${x+2} 40v12l10-6Z" fill="${gold}"/>
-    ${text(x+22,51,answer,'#ffabc9',size,true)}${mobile?'':'\n    <g id="bars">'+equalizer+'</g>'}
+    <path d="M${x+2} ${baseline+spacing-11}v12l10-6Z" fill="${gold}"/>
+    ${text(x+22,baseline+spacing,answer,'#ffabc9',size,true)}${mobile?'':'\n    <g id="bars">'+equalizer+'</g>'}
   </g>
   <g id="ready">
-    ${text(x,77,prefix,white,size,true)}
-    <rect id="cursor" x="${start}" y="65" width="8" height="15" fill="${pink}"/>
+    ${text(x,baseline+2*spacing,prefix,white,size,true)}
+    <rect id="cursor" x="${start}" y="${baseline+2*spacing-size+2}" width="${Math.round(step)}" height="${size+1}" fill="${pink}"/>
   </g>`;
-  return frame(w,94,command,answer,contents);
+  return frame(w,mobile?94:112,command,answer,contents);
 }
 for (const mobile of [false,true]) {
   const suffix = mobile ? '-mobile.svg' : '.svg';
